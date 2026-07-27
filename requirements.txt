@@ -1,0 +1,16 @@
+# Ransomware Threat Intelligence Tool v2 — Dependencies
+#
+# Core functionality (IOC collection, detection, allowlist, reports):
+#   ZERO external dependencies — Python 3.8+ standard library only
+#
+# The MITRE ATT&CK enrichment uses the public MITRE CTI GitHub JSON endpoint
+# (no API key required, no external libraries needed).
+#
+# The ransomware.live enrichment uses standard urllib (built-in).
+#
+# If you want to use the official TAXII2 client instead of the GitHub JSON
+# endpoint in the future, install the optional packages below:
+#
+# Optional (not required for current implementation):
+# taxii2-client>=2.3.0
+# stix2>=3.0.1

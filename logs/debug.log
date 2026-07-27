@@ -1,0 +1,1400 @@
+2026-02-23 03:13:00,242 [DEBUG   ] __main__:113 - Debug mode ACTIVE - all internal decisions will be logged
+2026-02-23 03:13:00,242 [DEBUG   ] __main__:113 - Debug mode ACTIVE - all internal decisions will be logged
+2026-02-23 03:13:00,244 [DEBUG   ] knowledge_base:636 - [KB] Resolved update mode: force
+2026-02-23 03:13:00,244 [DEBUG   ] knowledge_base:636 - [KB] Resolved update mode: force
+2026-02-23 03:13:00,244 [INFO    ] knowledge_base:370 - [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-02-23 03:13:00,244 [INFO    ] knowledge_base:370 - [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-02-23 03:13:00,244 [DEBUG   ] knowledge_base:266 - [KB] Fetching: https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json
+2026-02-23 03:13:00,244 [DEBUG   ] knowledge_base:266 - [KB] Fetching: https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json
+2026-02-23 03:13:20,365 [DEBUG   ] knowledge_base:269 - [KB] Received 45,126,961 bytes from https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json
+2026-02-23 03:13:20,365 [DEBUG   ] knowledge_base:269 - [KB] Received 45,126,961 bytes from https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json
+2026-02-23 03:13:20,808 [DEBUG   ] knowledge_base:300 - [MITRE] Parsing 24771 STIX objects
+2026-02-23 03:13:20,808 [DEBUG   ] knowledge_base:300 - [MITRE] Parsing 24771 STIX objects
+2026-02-23 03:13:20,853 [DEBUG   ] knowledge_base:361 - [MITRE] Extracted 21 ransomware-relevant groups
+2026-02-23 03:13:20,853 [DEBUG   ] knowledge_base:361 - [MITRE] Extracted 21 ransomware-relevant groups
+2026-02-23 03:13:20,854 [INFO    ] knowledge_base:377 - [KB] MITRE: extracted 21 ransomware group profiles
+2026-02-23 03:13:20,854 [INFO    ] knowledge_base:377 - [KB] MITRE: extracted 21 ransomware group profiles
+2026-02-23 03:13:20,855 [INFO    ] knowledge_base:388 - [KB] Fetching ransomware.live group activity data...
+2026-02-23 03:13:20,855 [INFO    ] knowledge_base:388 - [KB] Fetching ransomware.live group activity data...
+2026-02-23 03:13:20,855 [DEBUG   ] knowledge_base:266 - [KB] Fetching: https://api.ransomware.live/v2/groups
+2026-02-23 03:13:20,855 [DEBUG   ] knowledge_base:266 - [KB] Fetching: https://api.ransomware.live/v2/groups
+2026-02-23 03:13:22,653 [DEBUG   ] knowledge_base:269 - [KB] Received 608,244 bytes from https://api.ransomware.live/v2/groups
+2026-02-23 03:13:22,653 [DEBUG   ] knowledge_base:269 - [KB] Received 608,244 bytes from https://api.ransomware.live/v2/groups
+2026-02-23 03:13:22,664 [INFO    ] knowledge_base:407 - [KB] ransomware.live: 320 groups retrieved
+2026-02-23 03:13:22,664 [INFO    ] knowledge_base:407 - [KB] ransomware.live: 320 groups retrieved
+2026-02-23 03:13:22,664 [DEBUG   ] knowledge_base:266 - [KB] Fetching: https://api.ransomware.live/v2/recentvictims
+2026-02-23 03:13:22,664 [DEBUG   ] knowledge_base:266 - [KB] Fetching: https://api.ransomware.live/v2/recentvictims
+2026-02-23 03:13:23,472 [DEBUG   ] knowledge_base:269 - [KB] Received 81,420 bytes from https://api.ransomware.live/v2/recentvictims
+2026-02-23 03:13:23,472 [DEBUG   ] knowledge_base:269 - [KB] Received 81,420 bytes from https://api.ransomware.live/v2/recentvictims
+2026-02-23 03:13:23,474 [INFO    ] knowledge_base:429 - [KB] ransomware.live: victim counts processed for last 30 days
+2026-02-23 03:13:23,474 [INFO    ] knowledge_base:429 - [KB] ransomware.live: victim counts processed for last 30 days
+2026-02-23 03:13:23,476 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: LockBit | victims_30d=0 | active=True
+2026-02-23 03:13:23,476 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: LockBit | victims_30d=0 | active=True
+2026-02-23 03:13:23,479 [DEBUG   ] knowledge_base:533 - [KB] MITRE enriched: Cl0p (+34 TTPs)
+2026-02-23 03:13:23,479 [DEBUG   ] knowledge_base:533 - [KB] MITRE enriched: Cl0p (+34 TTPs)
+2026-02-23 03:13:23,480 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: RansomHub | victims_30d=0 | active=True
+2026-02-23 03:13:23,480 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: RansomHub | victims_30d=0 | active=True
+2026-02-23 03:13:23,481 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: BlackBasta | victims_30d=0 | active=True
+2026-02-23 03:13:23,481 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: BlackBasta | victims_30d=0 | active=True
+2026-02-23 03:13:23,482 [DEBUG   ] knowledge_base:533 - [KB] MITRE enriched: Akira (+17 TTPs)
+2026-02-23 03:13:23,482 [DEBUG   ] knowledge_base:533 - [KB] MITRE enriched: Akira (+17 TTPs)
+2026-02-23 03:13:23,482 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: Akira | victims_30d=0 | active=True
+2026-02-23 03:13:23,482 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: Akira | victims_30d=0 | active=True
+2026-02-23 03:13:23,482 [DEBUG   ] knowledge_base:533 - [KB] MITRE enriched: Play (+26 TTPs)
+2026-02-23 03:13:23,482 [DEBUG   ] knowledge_base:533 - [KB] MITRE enriched: Play (+26 TTPs)
+2026-02-23 03:13:23,484 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: Play | victims_30d=0 | active=True
+2026-02-23 03:13:23,484 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: Play | victims_30d=0 | active=True
+2026-02-23 03:13:23,487 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: Hunters | victims_30d=0 | active=True
+2026-02-23 03:13:23,487 [DEBUG   ] knowledge_base:548 - [KB] Live enriched: Hunters | victims_30d=0 | active=True
+2026-02-23 03:13:23,490 [DEBUG   ] knowledge_base:598 - [KB] New family added: 0mega (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,490 [DEBUG   ] knowledge_base:598 - [KB] New family added: 0mega (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,490 [DEBUG   ] knowledge_base:598 - [KB] New family added: 8base (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,490 [DEBUG   ] knowledge_base:598 - [KB] New family added: 8base (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,492 [DEBUG   ] knowledge_base:598 - [KB] New family added: Abrahams_Ax (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,492 [DEBUG   ] knowledge_base:598 - [KB] New family added: Abrahams_Ax (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,492 [DEBUG   ] knowledge_base:598 - [KB] New family added: abyss (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,492 [DEBUG   ] knowledge_base:598 - [KB] New family added: abyss (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,493 [DEBUG   ] knowledge_base:598 - [KB] New family added: adminlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,493 [DEBUG   ] knowledge_base:598 - [KB] New family added: adminlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,494 [DEBUG   ] knowledge_base:598 - [KB] New family added: againstthewest (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,494 [DEBUG   ] knowledge_base:598 - [KB] New family added: againstthewest (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,495 [DEBUG   ] knowledge_base:598 - [KB] New family added: aGl0bGVyCg (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,495 [DEBUG   ] knowledge_base:598 - [KB] New family added: aGl0bGVyCg (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,496 [DEBUG   ] knowledge_base:598 - [KB] New family added: ako (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,496 [DEBUG   ] knowledge_base:598 - [KB] New family added: ako (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,496 [DEBUG   ] knowledge_base:598 - [KB] New family added: alphalocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,496 [DEBUG   ] knowledge_base:598 - [KB] New family added: alphalocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,498 [DEBUG   ] knowledge_base:598 - [KB] New family added: alphv (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,498 [DEBUG   ] knowledge_base:598 - [KB] New family added: alphv (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,499 [DEBUG   ] knowledge_base:598 - [KB] New family added: apt73 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,499 [DEBUG   ] knowledge_base:598 - [KB] New family added: apt73 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,500 [DEBUG   ] knowledge_base:598 - [KB] New family added: arcusmedia (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,500 [DEBUG   ] knowledge_base:598 - [KB] New family added: arcusmedia (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,501 [DEBUG   ] knowledge_base:598 - [KB] New family added: arvinclub (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,501 [DEBUG   ] knowledge_base:598 - [KB] New family added: arvinclub (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,501 [DEBUG   ] knowledge_base:598 - [KB] New family added: atomsilo (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,501 [DEBUG   ] knowledge_base:598 - [KB] New family added: atomsilo (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,502 [DEBUG   ] knowledge_base:598 - [KB] New family added: avaddon (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,502 [DEBUG   ] knowledge_base:598 - [KB] New family added: avaddon (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,504 [DEBUG   ] knowledge_base:598 - [KB] New family added: avos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,504 [DEBUG   ] knowledge_base:598 - [KB] New family added: avos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,506 [DEBUG   ] knowledge_base:598 - [KB] New family added: avoslocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,506 [DEBUG   ] knowledge_base:598 - [KB] New family added: avoslocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,507 [DEBUG   ] knowledge_base:598 - [KB] New family added: aztroteam (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,507 [DEBUG   ] knowledge_base:598 - [KB] New family added: aztroteam (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,509 [DEBUG   ] knowledge_base:598 - [KB] New family added: babuk (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,509 [DEBUG   ] knowledge_base:598 - [KB] New family added: babuk (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,510 [DEBUG   ] knowledge_base:598 - [KB] New family added: babuk2 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,510 [DEBUG   ] knowledge_base:598 - [KB] New family added: babuk2 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,511 [DEBUG   ] knowledge_base:598 - [KB] New family added: babyduck (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,511 [DEBUG   ] knowledge_base:598 - [KB] New family added: babyduck (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,513 [DEBUG   ] knowledge_base:598 - [KB] New family added: bianlian (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,513 [DEBUG   ] knowledge_base:598 - [KB] New family added: bianlian (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,517 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackbyte (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,517 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackbyte (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,520 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackmatter (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,520 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackmatter (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,521 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackout (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,521 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackout (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,522 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackshadow (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,522 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackshadow (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,525 [DEBUG   ] knowledge_base:598 - [KB] New family added: blacksuit (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,525 [DEBUG   ] knowledge_base:598 - [KB] New family added: blacksuit (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,525 [DEBUG   ] knowledge_base:598 - [KB] New family added: blacktor (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,525 [DEBUG   ] knowledge_base:598 - [KB] New family added: blacktor (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,526 [DEBUG   ] knowledge_base:598 - [KB] New family added: bluesky (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,526 [DEBUG   ] knowledge_base:598 - [KB] New family added: bluesky (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,529 [DEBUG   ] knowledge_base:598 - [KB] New family added: bonacigroup (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,529 [DEBUG   ] knowledge_base:598 - [KB] New family added: bonacigroup (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,530 [DEBUG   ] knowledge_base:598 - [KB] New family added: BrainCipher (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,530 [DEBUG   ] knowledge_base:598 - [KB] New family added: BrainCipher (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,531 [DEBUG   ] knowledge_base:598 - [KB] New family added: cactus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,531 [DEBUG   ] knowledge_base:598 - [KB] New family added: cactus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,533 [DEBUG   ] knowledge_base:598 - [KB] New family added: cheers (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,533 [DEBUG   ] knowledge_base:598 - [KB] New family added: cheers (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,533 [DEBUG   ] knowledge_base:598 - [KB] New family added: chilelocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,533 [DEBUG   ] knowledge_base:598 - [KB] New family added: chilelocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,537 [DEBUG   ] knowledge_base:598 - [KB] New family added: cicada3301 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,537 [DEBUG   ] knowledge_base:598 - [KB] New family added: cicada3301 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,538 [DEBUG   ] knowledge_base:598 - [KB] New family added: ciphbit (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,538 [DEBUG   ] knowledge_base:598 - [KB] New family added: ciphbit (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,540 [DEBUG   ] knowledge_base:598 - [KB] New family added: cloak (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,540 [DEBUG   ] knowledge_base:598 - [KB] New family added: cloak (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,541 [DEBUG   ] knowledge_base:598 - [KB] New family added: clop (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,541 [DEBUG   ] knowledge_base:598 - [KB] New family added: clop (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,543 [DEBUG   ] knowledge_base:598 - [KB] New family added: conti (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,543 [DEBUG   ] knowledge_base:598 - [KB] New family added: conti (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,545 [DEBUG   ] knowledge_base:598 - [KB] New family added: cooming (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,545 [DEBUG   ] knowledge_base:598 - [KB] New family added: cooming (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,547 [DEBUG   ] knowledge_base:598 - [KB] New family added: crosslock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,547 [DEBUG   ] knowledge_base:598 - [KB] New family added: crosslock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,548 [DEBUG   ] knowledge_base:598 - [KB] New family added: crylock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,548 [DEBUG   ] knowledge_base:598 - [KB] New family added: crylock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,549 [DEBUG   ] knowledge_base:598 - [KB] New family added: cryp70n1c0d3 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,549 [DEBUG   ] knowledge_base:598 - [KB] New family added: cryp70n1c0d3 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,550 [DEBUG   ] knowledge_base:598 - [KB] New family added: cryptbb (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,550 [DEBUG   ] knowledge_base:598 - [KB] New family added: cryptbb (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,552 [DEBUG   ] knowledge_base:598 - [KB] New family added: cryptnet (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,552 [DEBUG   ] knowledge_base:598 - [KB] New family added: cryptnet (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,553 [DEBUG   ] knowledge_base:598 - [KB] New family added: cuba (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,553 [DEBUG   ] knowledge_base:598 - [KB] New family added: cuba (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,556 [DEBUG   ] knowledge_base:598 - [KB] New family added: cyclops (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,556 [DEBUG   ] knowledge_base:598 - [KB] New family added: cyclops (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,558 [DEBUG   ] knowledge_base:598 - [KB] New family added: dagonlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,558 [DEBUG   ] knowledge_base:598 - [KB] New family added: dagonlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,559 [DEBUG   ] knowledge_base:598 - [KB] New family added: daixin (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,559 [DEBUG   ] knowledge_base:598 - [KB] New family added: daixin (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,560 [DEBUG   ] knowledge_base:598 - [KB] New family added: dAn0n (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,560 [DEBUG   ] knowledge_base:598 - [KB] New family added: dAn0n (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,562 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkangels (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,562 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkangels (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,564 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkbit (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,564 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkbit (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,565 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkleakmarket (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,565 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkleakmarket (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,566 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkpower (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,566 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkpower (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,568 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkrace (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,568 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkrace (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,570 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkside (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,570 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkside (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,574 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkvault (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,574 [DEBUG   ] knowledge_base:598 - [KB] New family added: darkvault (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,575 [DEBUG   ] knowledge_base:598 - [KB] New family added: dataleak (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,575 [DEBUG   ] knowledge_base:598 - [KB] New family added: dataleak (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,576 [DEBUG   ] knowledge_base:598 - [KB] New family added: diavol (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,576 [DEBUG   ] knowledge_base:598 - [KB] New family added: diavol (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,577 [DEBUG   ] knowledge_base:598 - [KB] New family added: dispossessor (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,577 [DEBUG   ] knowledge_base:598 - [KB] New family added: dispossessor (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,579 [DEBUG   ] knowledge_base:598 - [KB] New family added: donex (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,579 [DEBUG   ] knowledge_base:598 - [KB] New family added: donex (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,580 [DEBUG   ] knowledge_base:598 - [KB] New family added: donutleaks (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,580 [DEBUG   ] knowledge_base:598 - [KB] New family added: donutleaks (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,581 [DEBUG   ] knowledge_base:598 - [KB] New family added: doppelpaymer (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,581 [DEBUG   ] knowledge_base:598 - [KB] New family added: doppelpaymer (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,582 [DEBUG   ] knowledge_base:598 - [KB] New family added: dragonforce (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,582 [DEBUG   ] knowledge_base:598 - [KB] New family added: dragonforce (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,582 [DEBUG   ] knowledge_base:598 - [KB] New family added: dread (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,582 [DEBUG   ] knowledge_base:598 - [KB] New family added: dread (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,583 [DEBUG   ] knowledge_base:598 - [KB] New family added: dunghill (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,583 [DEBUG   ] knowledge_base:598 - [KB] New family added: dunghill (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,585 [DEBUG   ] knowledge_base:598 - [KB] New family added: ech0raix (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,585 [DEBUG   ] knowledge_base:598 - [KB] New family added: ech0raix (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,588 [DEBUG   ] knowledge_base:598 - [KB] New family added: ElDorado (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,588 [DEBUG   ] knowledge_base:598 - [KB] New family added: ElDorado (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,589 [DEBUG   ] knowledge_base:598 - [KB] New family added: embargo (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,589 [DEBUG   ] knowledge_base:598 - [KB] New family added: embargo (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,591 [DEBUG   ] knowledge_base:598 - [KB] New family added: entropy (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,591 [DEBUG   ] knowledge_base:598 - [KB] New family added: entropy (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,592 [DEBUG   ] knowledge_base:598 - [KB] New family added: ep918 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,592 [DEBUG   ] knowledge_base:598 - [KB] New family added: ep918 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,595 [DEBUG   ] knowledge_base:598 - [KB] New family added: everest (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,595 [DEBUG   ] knowledge_base:598 - [KB] New family added: everest (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,596 [DEBUG   ] knowledge_base:598 - [KB] New family added: exorcist (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,596 [DEBUG   ] knowledge_base:598 - [KB] New family added: exorcist (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,598 [DEBUG   ] knowledge_base:598 - [KB] New family added: flocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,598 [DEBUG   ] knowledge_base:598 - [KB] New family added: flocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,600 [DEBUG   ] knowledge_base:598 - [KB] New family added: fog (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,600 [DEBUG   ] knowledge_base:598 - [KB] New family added: fog (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,601 [DEBUG   ] knowledge_base:598 - [KB] New family added: freecivilian (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,601 [DEBUG   ] knowledge_base:598 - [KB] New family added: freecivilian (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,604 [DEBUG   ] knowledge_base:598 - [KB] New family added: fsteam (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,604 [DEBUG   ] knowledge_base:598 - [KB] New family added: fsteam (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,607 [DEBUG   ] knowledge_base:598 - [KB] New family added: grief (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,607 [DEBUG   ] knowledge_base:598 - [KB] New family added: grief (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,608 [DEBUG   ] knowledge_base:598 - [KB] New family added: groove (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,608 [DEBUG   ] knowledge_base:598 - [KB] New family added: groove (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,610 [DEBUG   ] knowledge_base:598 - [KB] New family added: hades (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,610 [DEBUG   ] knowledge_base:598 - [KB] New family added: hades (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,612 [DEBUG   ] knowledge_base:598 - [KB] New family added: handala (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,612 [DEBUG   ] knowledge_base:598 - [KB] New family added: handala (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,614 [DEBUG   ] knowledge_base:598 - [KB] New family added: haron (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,614 [DEBUG   ] knowledge_base:598 - [KB] New family added: haron (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,615 [DEBUG   ] knowledge_base:598 - [KB] New family added: helldown (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,615 [DEBUG   ] knowledge_base:598 - [KB] New family added: helldown (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,616 [DEBUG   ] knowledge_base:598 - [KB] New family added: hellogookie (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,616 [DEBUG   ] knowledge_base:598 - [KB] New family added: hellogookie (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,618 [DEBUG   ] knowledge_base:598 - [KB] New family added: hellokitty (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,618 [DEBUG   ] knowledge_base:598 - [KB] New family added: hellokitty (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,620 [DEBUG   ] knowledge_base:598 - [KB] New family added: hive (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,620 [DEBUG   ] knowledge_base:598 - [KB] New family added: hive (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,621 [DEBUG   ] knowledge_base:598 - [KB] New family added: holyghost (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,621 [DEBUG   ] knowledge_base:598 - [KB] New family added: holyghost (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,623 [DEBUG   ] knowledge_base:598 - [KB] New family added: hotarus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,623 [DEBUG   ] knowledge_base:598 - [KB] New family added: hotarus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,626 [DEBUG   ] knowledge_base:598 - [KB] New family added: icefire (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,626 [DEBUG   ] knowledge_base:598 - [KB] New family added: icefire (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,629 [DEBUG   ] knowledge_base:598 - [KB] New family added: incransom (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,629 [DEBUG   ] knowledge_base:598 - [KB] New family added: incransom (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,630 [DEBUG   ] knowledge_base:598 - [KB] New family added: insane (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,630 [DEBUG   ] knowledge_base:598 - [KB] New family added: insane (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,630 [DEBUG   ] knowledge_base:598 - [KB] New family added: karakurt (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,630 [DEBUG   ] knowledge_base:598 - [KB] New family added: karakurt (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,633 [DEBUG   ] knowledge_base:598 - [KB] New family added: karma (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,633 [DEBUG   ] knowledge_base:598 - [KB] New family added: karma (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,635 [DEBUG   ] knowledge_base:598 - [KB] New family added: kelvinsecurity (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,635 [DEBUG   ] knowledge_base:598 - [KB] New family added: kelvinsecurity (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,636 [DEBUG   ] knowledge_base:598 - [KB] New family added: killsec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,636 [DEBUG   ] knowledge_base:598 - [KB] New family added: killsec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,639 [DEBUG   ] knowledge_base:598 - [KB] New family added: knight (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,639 [DEBUG   ] knowledge_base:598 - [KB] New family added: knight (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,640 [DEBUG   ] knowledge_base:598 - [KB] New family added: la_piovra (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,640 [DEBUG   ] knowledge_base:598 - [KB] New family added: la_piovra (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,642 [DEBUG   ] knowledge_base:598 - [KB] New family added: leaktheanalyst (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,642 [DEBUG   ] knowledge_base:598 - [KB] New family added: leaktheanalyst (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,643 [DEBUG   ] knowledge_base:598 - [KB] New family added: lilith (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,643 [DEBUG   ] knowledge_base:598 - [KB] New family added: lilith (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,644 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockbit2 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,644 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockbit2 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,645 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockbit3 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,645 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockbit3 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,645 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockbit3_fs (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,645 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockbit3_fs (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,646 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockdata (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,646 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockdata (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,648 [DEBUG   ] knowledge_base:598 - [KB] New family added: lolnek (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,648 [DEBUG   ] knowledge_base:598 - [KB] New family added: lolnek (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,651 [DEBUG   ] knowledge_base:598 - [KB] New family added: lorenz (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,651 [DEBUG   ] knowledge_base:598 - [KB] New family added: lorenz (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,652 [DEBUG   ] knowledge_base:598 - [KB] New family added: losttrust (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,652 [DEBUG   ] knowledge_base:598 - [KB] New family added: losttrust (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,654 [DEBUG   ] knowledge_base:598 - [KB] New family added: lv (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,654 [DEBUG   ] knowledge_base:598 - [KB] New family added: lv (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,655 [DEBUG   ] knowledge_base:598 - [KB] New family added: lynx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,655 [DEBUG   ] knowledge_base:598 - [KB] New family added: lynx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,656 [DEBUG   ] knowledge_base:598 - [KB] New family added: madcat (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,656 [DEBUG   ] knowledge_base:598 - [KB] New family added: madcat (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,656 [DEBUG   ] knowledge_base:598 - [KB] New family added: madliberator (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,656 [DEBUG   ] knowledge_base:598 - [KB] New family added: madliberator (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,657 [DEBUG   ] knowledge_base:598 - [KB] New family added: malas (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,657 [DEBUG   ] knowledge_base:598 - [KB] New family added: malas (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,658 [DEBUG   ] knowledge_base:598 - [KB] New family added: malekteam (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,658 [DEBUG   ] knowledge_base:598 - [KB] New family added: malekteam (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,658 [DEBUG   ] knowledge_base:598 - [KB] New family added: mallox (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,658 [DEBUG   ] knowledge_base:598 - [KB] New family added: mallox (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,659 [DEBUG   ] knowledge_base:598 - [KB] New family added: marketo (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,659 [DEBUG   ] knowledge_base:598 - [KB] New family added: marketo (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,660 [DEBUG   ] knowledge_base:598 - [KB] New family added: maze (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,660 [DEBUG   ] knowledge_base:598 - [KB] New family added: maze (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,660 [DEBUG   ] knowledge_base:598 - [KB] New family added: mbc (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,660 [DEBUG   ] knowledge_base:598 - [KB] New family added: mbc (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,661 [DEBUG   ] knowledge_base:598 - [KB] New family added: medusa (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,661 [DEBUG   ] knowledge_base:598 - [KB] New family added: medusa (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,661 [DEBUG   ] knowledge_base:598 - [KB] New family added: medusalocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,661 [DEBUG   ] knowledge_base:598 - [KB] New family added: medusalocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,662 [DEBUG   ] knowledge_base:598 - [KB] New family added: meow (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,662 [DEBUG   ] knowledge_base:598 - [KB] New family added: meow (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,662 [DEBUG   ] knowledge_base:598 - [KB] New family added: metaencryptor (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,662 [DEBUG   ] knowledge_base:598 - [KB] New family added: metaencryptor (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,663 [DEBUG   ] knowledge_base:598 - [KB] New family added: midas (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,663 [DEBUG   ] knowledge_base:598 - [KB] New family added: midas (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,664 [DEBUG   ] knowledge_base:598 - [KB] New family added: mindware (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,664 [DEBUG   ] knowledge_base:598 - [KB] New family added: mindware (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,664 [DEBUG   ] knowledge_base:598 - [KB] New family added: mogilevich (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,664 [DEBUG   ] knowledge_base:598 - [KB] New family added: mogilevich (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,665 [DEBUG   ] knowledge_base:598 - [KB] New family added: moneymessage (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,665 [DEBUG   ] knowledge_base:598 - [KB] New family added: moneymessage (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,665 [DEBUG   ] knowledge_base:598 - [KB] New family added: monti (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,665 [DEBUG   ] knowledge_base:598 - [KB] New family added: monti (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,666 [DEBUG   ] knowledge_base:598 - [KB] New family added: mosesstaff (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,666 [DEBUG   ] knowledge_base:598 - [KB] New family added: mosesstaff (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,667 [DEBUG   ] knowledge_base:598 - [KB] New family added: mountlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,667 [DEBUG   ] knowledge_base:598 - [KB] New family added: mountlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,669 [DEBUG   ] knowledge_base:598 - [KB] New family added: mydecryptor (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,669 [DEBUG   ] knowledge_base:598 - [KB] New family added: mydecryptor (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,670 [DEBUG   ] knowledge_base:598 - [KB] New family added: n3tworm (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,670 [DEBUG   ] knowledge_base:598 - [KB] New family added: n3tworm (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,671 [DEBUG   ] knowledge_base:598 - [KB] New family added: nefilim (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,671 [DEBUG   ] knowledge_base:598 - [KB] New family added: nefilim (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,672 [DEBUG   ] knowledge_base:598 - [KB] New family added: nemty (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,672 [DEBUG   ] knowledge_base:598 - [KB] New family added: nemty (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,673 [DEBUG   ] knowledge_base:598 - [KB] New family added: netwalker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,673 [DEBUG   ] knowledge_base:598 - [KB] New family added: netwalker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,675 [DEBUG   ] knowledge_base:598 - [KB] New family added: nevada (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,675 [DEBUG   ] knowledge_base:598 - [KB] New family added: nevada (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,676 [DEBUG   ] knowledge_base:598 - [KB] New family added: nightsky (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,676 [DEBUG   ] knowledge_base:598 - [KB] New family added: nightsky (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,677 [DEBUG   ] knowledge_base:598 - [KB] New family added: noescape (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,677 [DEBUG   ] knowledge_base:598 - [KB] New family added: noescape (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,677 [DEBUG   ] knowledge_base:598 - [KB] New family added: nokoyawa (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,677 [DEBUG   ] knowledge_base:598 - [KB] New family added: nokoyawa (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,678 [DEBUG   ] knowledge_base:598 - [KB] New family added: noname (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,678 [DEBUG   ] knowledge_base:598 - [KB] New family added: noname (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,679 [DEBUG   ] knowledge_base:598 - [KB] New family added: onepercent (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,679 [DEBUG   ] knowledge_base:598 - [KB] New family added: onepercent (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,680 [DEBUG   ] knowledge_base:598 - [KB] New family added: onyx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,680 [DEBUG   ] knowledge_base:598 - [KB] New family added: onyx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,681 [DEBUG   ] knowledge_base:598 - [KB] New family added: pandora (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,681 [DEBUG   ] knowledge_base:598 - [KB] New family added: pandora (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,682 [DEBUG   ] knowledge_base:598 - [KB] New family added: pay2key (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,682 [DEBUG   ] knowledge_base:598 - [KB] New family added: pay2key (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,683 [DEBUG   ] knowledge_base:598 - [KB] New family added: payloadbin (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,683 [DEBUG   ] knowledge_base:598 - [KB] New family added: payloadbin (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,684 [DEBUG   ] knowledge_base:598 - [KB] New family added: projectrelic (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,684 [DEBUG   ] knowledge_base:598 - [KB] New family added: projectrelic (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,686 [DEBUG   ] knowledge_base:598 - [KB] New family added: prolock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,686 [DEBUG   ] knowledge_base:598 - [KB] New family added: prolock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,689 [DEBUG   ] knowledge_base:598 - [KB] New family added: prometheus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,689 [DEBUG   ] knowledge_base:598 - [KB] New family added: prometheus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,691 [DEBUG   ] knowledge_base:598 - [KB] New family added: pysa (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,691 [DEBUG   ] knowledge_base:598 - [KB] New family added: pysa (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,692 [DEBUG   ] knowledge_base:598 - [KB] New family added: qilin (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,692 [DEBUG   ] knowledge_base:598 - [KB] New family added: qilin (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,694 [DEBUG   ] knowledge_base:598 - [KB] New family added: qiulong (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,694 [DEBUG   ] knowledge_base:598 - [KB] New family added: qiulong (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,694 [DEBUG   ] knowledge_base:598 - [KB] New family added: qlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,694 [DEBUG   ] knowledge_base:598 - [KB] New family added: qlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,695 [DEBUG   ] knowledge_base:598 - [KB] New family added: quantum (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,695 [DEBUG   ] knowledge_base:598 - [KB] New family added: quantum (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,695 [DEBUG   ] knowledge_base:598 - [KB] New family added: rabbithole (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,695 [DEBUG   ] knowledge_base:598 - [KB] New family added: rabbithole (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,697 [DEBUG   ] knowledge_base:598 - [KB] New family added: ragnarlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,697 [DEBUG   ] knowledge_base:598 - [KB] New family added: ragnarlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,698 [DEBUG   ] knowledge_base:598 - [KB] New family added: ragnarok (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,698 [DEBUG   ] knowledge_base:598 - [KB] New family added: ragnarok (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,699 [DEBUG   ] knowledge_base:598 - [KB] New family added: ramp (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,699 [DEBUG   ] knowledge_base:598 - [KB] New family added: ramp (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,700 [DEBUG   ] knowledge_base:598 - [KB] New family added: rancoz (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,700 [DEBUG   ] knowledge_base:598 - [KB] New family added: rancoz (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,702 [DEBUG   ] knowledge_base:598 - [KB] New family added: ranion (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,702 [DEBUG   ] knowledge_base:598 - [KB] New family added: ranion (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,705 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomcartel (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,705 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomcartel (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,707 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomcortex (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,707 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomcortex (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,709 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomed (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,709 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomed (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,711 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomexx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,711 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomexx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,713 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomhouse (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,713 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransomhouse (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,714 [DEBUG   ] knowledge_base:598 - [KB] New family added: ranstreet (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,714 [DEBUG   ] knowledge_base:598 - [KB] New family added: ranstreet (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,715 [DEBUG   ] knowledge_base:598 - [KB] New family added: ranzy (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,715 [DEBUG   ] knowledge_base:598 - [KB] New family added: ranzy (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,717 [DEBUG   ] knowledge_base:598 - [KB] New family added: raworld (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,717 [DEBUG   ] knowledge_base:598 - [KB] New family added: raworld (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,722 [DEBUG   ] knowledge_base:598 - [KB] New family added: raznatovic (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,722 [DEBUG   ] knowledge_base:598 - [KB] New family added: raznatovic (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,723 [DEBUG   ] knowledge_base:598 - [KB] New family added: redalert (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,723 [DEBUG   ] knowledge_base:598 - [KB] New family added: redalert (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,726 [DEBUG   ] knowledge_base:598 - [KB] New family added: redransomware (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,726 [DEBUG   ] knowledge_base:598 - [KB] New family added: redransomware (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,727 [DEBUG   ] knowledge_base:598 - [KB] New family added: revil (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,727 [DEBUG   ] knowledge_base:598 - [KB] New family added: revil (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,728 [DEBUG   ] knowledge_base:598 - [KB] New family added: rhysida (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,728 [DEBUG   ] knowledge_base:598 - [KB] New family added: rhysida (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,728 [DEBUG   ] knowledge_base:598 - [KB] New family added: robinhood (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,728 [DEBUG   ] knowledge_base:598 - [KB] New family added: robinhood (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,729 [DEBUG   ] knowledge_base:598 - [KB] New family added: rook (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,729 [DEBUG   ] knowledge_base:598 - [KB] New family added: rook (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,730 [DEBUG   ] knowledge_base:598 - [KB] New family added: royal (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,730 [DEBUG   ] knowledge_base:598 - [KB] New family added: royal (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,731 [DEBUG   ] knowledge_base:598 - [KB] New family added: rransom (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,731 [DEBUG   ] knowledge_base:598 - [KB] New family added: rransom (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,732 [DEBUG   ] knowledge_base:598 - [KB] New family added: sabbath (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,732 [DEBUG   ] knowledge_base:598 - [KB] New family added: sabbath (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,732 [DEBUG   ] knowledge_base:598 - [KB] New family added: SenSayQ (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,732 [DEBUG   ] knowledge_base:598 - [KB] New family added: SenSayQ (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,737 [DEBUG   ] knowledge_base:598 - [KB] New family added: shadow (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,737 [DEBUG   ] knowledge_base:598 - [KB] New family added: shadow (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,739 [DEBUG   ] knowledge_base:598 - [KB] New family added: shaoleaks (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,739 [DEBUG   ] knowledge_base:598 - [KB] New family added: shaoleaks (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,740 [DEBUG   ] knowledge_base:598 - [KB] New family added: siegedsec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,740 [DEBUG   ] knowledge_base:598 - [KB] New family added: siegedsec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,741 [DEBUG   ] knowledge_base:598 - [KB] New family added: slug (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,741 [DEBUG   ] knowledge_base:598 - [KB] New family added: slug (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,742 [DEBUG   ] knowledge_base:598 - [KB] New family added: snatch (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,742 [DEBUG   ] knowledge_base:598 - [KB] New family added: snatch (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,744 [DEBUG   ] knowledge_base:598 - [KB] New family added: solidbit (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,744 [DEBUG   ] knowledge_base:598 - [KB] New family added: solidbit (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,746 [DEBUG   ] knowledge_base:598 - [KB] New family added: spacebears (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,746 [DEBUG   ] knowledge_base:598 - [KB] New family added: spacebears (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,747 [DEBUG   ] knowledge_base:598 - [KB] New family added: sparta (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,747 [DEBUG   ] knowledge_base:598 - [KB] New family added: sparta (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,747 [DEBUG   ] knowledge_base:598 - [KB] New family added: spook (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,747 [DEBUG   ] knowledge_base:598 - [KB] New family added: spook (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,749 [DEBUG   ] knowledge_base:598 - [KB] New family added: stormous (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,749 [DEBUG   ] knowledge_base:598 - [KB] New family added: stormous (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,750 [DEBUG   ] knowledge_base:598 - [KB] New family added: sugar (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,750 [DEBUG   ] knowledge_base:598 - [KB] New family added: sugar (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,750 [DEBUG   ] knowledge_base:598 - [KB] New family added: suncrypt (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,750 [DEBUG   ] knowledge_base:598 - [KB] New family added: suncrypt (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,751 [DEBUG   ] knowledge_base:598 - [KB] New family added: synack (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,751 [DEBUG   ] knowledge_base:598 - [KB] New family added: synack (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,753 [DEBUG   ] knowledge_base:598 - [KB] New family added: threeam (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,753 [DEBUG   ] knowledge_base:598 - [KB] New family added: threeam (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,754 [DEBUG   ] knowledge_base:598 - [KB] New family added: toufan (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,754 [DEBUG   ] knowledge_base:598 - [KB] New family added: toufan (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,756 [DEBUG   ] knowledge_base:598 - [KB] New family added: trigona (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,756 [DEBUG   ] knowledge_base:598 - [KB] New family added: trigona (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,757 [DEBUG   ] knowledge_base:598 - [KB] New family added: trinity (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,757 [DEBUG   ] knowledge_base:598 - [KB] New family added: trinity (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,758 [DEBUG   ] knowledge_base:598 - [KB] New family added: trisec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,758 [DEBUG   ] knowledge_base:598 - [KB] New family added: trisec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,759 [DEBUG   ] knowledge_base:598 - [KB] New family added: u-bomb (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,759 [DEBUG   ] knowledge_base:598 - [KB] New family added: u-bomb (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,760 [DEBUG   ] knowledge_base:598 - [KB] New family added: underground (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,760 [DEBUG   ] knowledge_base:598 - [KB] New family added: underground (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,761 [DEBUG   ] knowledge_base:598 - [KB] New family added: unknown (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,761 [DEBUG   ] knowledge_base:598 - [KB] New family added: unknown (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,762 [DEBUG   ] knowledge_base:598 - [KB] New family added: unsafe (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,762 [DEBUG   ] knowledge_base:598 - [KB] New family added: unsafe (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,762 [DEBUG   ] knowledge_base:598 - [KB] New family added: vanirgroup (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,762 [DEBUG   ] knowledge_base:598 - [KB] New family added: vanirgroup (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,762 [DEBUG   ] knowledge_base:598 - [KB] New family added: vendetta (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,762 [DEBUG   ] knowledge_base:598 - [KB] New family added: vendetta (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,763 [DEBUG   ] knowledge_base:598 - [KB] New family added: vfokx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,763 [DEBUG   ] knowledge_base:598 - [KB] New family added: vfokx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,764 [DEBUG   ] knowledge_base:598 - [KB] New family added: vicesociety (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,764 [DEBUG   ] knowledge_base:598 - [KB] New family added: vicesociety (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,765 [DEBUG   ] knowledge_base:598 - [KB] New family added: wannacry (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,765 [DEBUG   ] knowledge_base:598 - [KB] New family added: wannacry (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,765 [DEBUG   ] knowledge_base:598 - [KB] New family added: werewolves (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,765 [DEBUG   ] knowledge_base:598 - [KB] New family added: werewolves (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,766 [DEBUG   ] knowledge_base:598 - [KB] New family added: x001xs (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,766 [DEBUG   ] knowledge_base:598 - [KB] New family added: x001xs (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,767 [DEBUG   ] knowledge_base:598 - [KB] New family added: xinglocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,767 [DEBUG   ] knowledge_base:598 - [KB] New family added: xinglocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,769 [DEBUG   ] knowledge_base:598 - [KB] New family added: xinof (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,769 [DEBUG   ] knowledge_base:598 - [KB] New family added: xinof (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,770 [DEBUG   ] knowledge_base:598 - [KB] New family added: yanluowang (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,770 [DEBUG   ] knowledge_base:598 - [KB] New family added: yanluowang (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,771 [DEBUG   ] knowledge_base:598 - [KB] New family added: zeon (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,771 [DEBUG   ] knowledge_base:598 - [KB] New family added: zeon (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,772 [DEBUG   ] knowledge_base:598 - [KB] New family added: zerotolerance (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,772 [DEBUG   ] knowledge_base:598 - [KB] New family added: zerotolerance (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,773 [DEBUG   ] knowledge_base:598 - [KB] New family added: ValenciaLeaks (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,773 [DEBUG   ] knowledge_base:598 - [KB] New family added: ValenciaLeaks (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,774 [DEBUG   ] knowledge_base:598 - [KB] New family added: orca (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,774 [DEBUG   ] knowledge_base:598 - [KB] New family added: orca (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,774 [DEBUG   ] knowledge_base:598 - [KB] New family added: ContFR (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,774 [DEBUG   ] knowledge_base:598 - [KB] New family added: ContFR (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,774 [DEBUG   ] knowledge_base:598 - [KB] New family added: nitrogen (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,774 [DEBUG   ] knowledge_base:598 - [KB] New family added: nitrogen (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,775 [DEBUG   ] knowledge_base:598 - [KB] New family added: sarcoma (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,775 [DEBUG   ] knowledge_base:598 - [KB] New family added: sarcoma (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,777 [DEBUG   ] knowledge_base:598 - [KB] New family added: interlock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,777 [DEBUG   ] knowledge_base:598 - [KB] New family added: interlock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,777 [DEBUG   ] knowledge_base:598 - [KB] New family added: hellcat (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,777 [DEBUG   ] knowledge_base:598 - [KB] New family added: hellcat (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,777 [DEBUG   ] knowledge_base:598 - [KB] New family added: apos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,777 [DEBUG   ] knowledge_base:598 - [KB] New family added: apos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,779 [DEBUG   ] knowledge_base:598 - [KB] New family added: playboy (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,779 [DEBUG   ] knowledge_base:598 - [KB] New family added: playboy (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,780 [DEBUG   ] knowledge_base:598 - [KB] New family added: kairos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,780 [DEBUG   ] knowledge_base:598 - [KB] New family added: kairos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,780 [DEBUG   ] knowledge_base:598 - [KB] New family added: chort (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,780 [DEBUG   ] knowledge_base:598 - [KB] New family added: chort (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,781 [DEBUG   ] knowledge_base:598 - [KB] New family added: termite (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,781 [DEBUG   ] knowledge_base:598 - [KB] New family added: termite (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,782 [DEBUG   ] knowledge_base:598 - [KB] New family added: safepay (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,782 [DEBUG   ] knowledge_base:598 - [KB] New family added: safepay (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,783 [DEBUG   ] knowledge_base:598 - [KB] New family added: argonauts (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,783 [DEBUG   ] knowledge_base:598 - [KB] New family added: argonauts (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,784 [DEBUG   ] knowledge_base:598 - [KB] New family added: funksec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,784 [DEBUG   ] knowledge_base:598 - [KB] New family added: funksec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,785 [DEBUG   ] knowledge_base:598 - [KB] New family added: bluebox (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,785 [DEBUG   ] knowledge_base:598 - [KB] New family added: bluebox (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,787 [DEBUG   ] knowledge_base:598 - [KB] New family added: dragonransomware (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,787 [DEBUG   ] knowledge_base:598 - [KB] New family added: dragonransomware (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,789 [DEBUG   ] knowledge_base:598 - [KB] New family added: morpheus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,789 [DEBUG   ] knowledge_base:598 - [KB] New family added: morpheus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,790 [DEBUG   ] knowledge_base:598 - [KB] New family added: GDLockerSec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,790 [DEBUG   ] knowledge_base:598 - [KB] New family added: GDLockerSec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,792 [DEBUG   ] knowledge_base:598 - [KB] New family added: kraken (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,792 [DEBUG   ] knowledge_base:598 - [KB] New family added: kraken (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,792 [DEBUG   ] knowledge_base:598 - [KB] New family added: linkc (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,792 [DEBUG   ] knowledge_base:598 - [KB] New family added: linkc (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,794 [DEBUG   ] knowledge_base:598 - [KB] New family added: anubis (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,794 [DEBUG   ] knowledge_base:598 - [KB] New family added: anubis (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,795 [DEBUG   ] knowledge_base:598 - [KB] New family added: RunSomeWares (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,795 [DEBUG   ] knowledge_base:598 - [KB] New family added: RunSomeWares (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,796 [DEBUG   ] knowledge_base:598 - [KB] New family added: skira (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,796 [DEBUG   ] knowledge_base:598 - [KB] New family added: skira (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,798 [DEBUG   ] knowledge_base:598 - [KB] New family added: weyhro (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,798 [DEBUG   ] knowledge_base:598 - [KB] New family added: weyhro (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,799 [DEBUG   ] knowledge_base:598 - [KB] New family added: crazyhunter (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,799 [DEBUG   ] knowledge_base:598 - [KB] New family added: crazyhunter (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,800 [DEBUG   ] knowledge_base:598 - [KB] New family added: mamona (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,800 [DEBUG   ] knowledge_base:598 - [KB] New family added: mamona (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,801 [DEBUG   ] knowledge_base:598 - [KB] New family added: nightspire (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,801 [DEBUG   ] knowledge_base:598 - [KB] New family added: nightspire (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,803 [DEBUG   ] knowledge_base:598 - [KB] New family added: secp0 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,803 [DEBUG   ] knowledge_base:598 - [KB] New family added: secp0 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,804 [DEBUG   ] knowledge_base:598 - [KB] New family added: VanHelsing (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,804 [DEBUG   ] knowledge_base:598 - [KB] New family added: VanHelsing (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,804 [DEBUG   ] knowledge_base:598 - [KB] New family added: frag (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,804 [DEBUG   ] knowledge_base:598 - [KB] New family added: frag (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,806 [DEBUG   ] knowledge_base:598 - [KB] New family added: arkana (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,806 [DEBUG   ] knowledge_base:598 - [KB] New family added: arkana (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,808 [DEBUG   ] knowledge_base:598 - [KB] New family added: ralord (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,808 [DEBUG   ] knowledge_base:598 - [KB] New family added: ralord (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,809 [DEBUG   ] knowledge_base:598 - [KB] New family added: chaos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,809 [DEBUG   ] knowledge_base:598 - [KB] New family added: chaos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,810 [DEBUG   ] knowledge_base:598 - [KB] New family added: bert (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,810 [DEBUG   ] knowledge_base:598 - [KB] New family added: bert (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,812 [DEBUG   ] knowledge_base:598 - [KB] New family added: devman (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,812 [DEBUG   ] knowledge_base:598 - [KB] New family added: devman (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,813 [DEBUG   ] knowledge_base:598 - [KB] New family added: crypto24 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,813 [DEBUG   ] knowledge_base:598 - [KB] New family added: crypto24 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,814 [DEBUG   ] knowledge_base:598 - [KB] New family added: silent (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,814 [DEBUG   ] knowledge_base:598 - [KB] New family added: silent (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,815 [DEBUG   ] knowledge_base:598 - [KB] New family added: gunra (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,815 [DEBUG   ] knowledge_base:598 - [KB] New family added: gunra (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,817 [DEBUG   ] knowledge_base:598 - [KB] New family added: nova (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,817 [DEBUG   ] knowledge_base:598 - [KB] New family added: nova (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,819 [DEBUG   ] knowledge_base:598 - [KB] New family added: zerolockersec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,819 [DEBUG   ] knowledge_base:598 - [KB] New family added: zerolockersec (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,819 [DEBUG   ] knowledge_base:598 - [KB] New family added: J (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,819 [DEBUG   ] knowledge_base:598 - [KB] New family added: J (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,822 [DEBUG   ] knowledge_base:598 - [KB] New family added: IMNCrew (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,822 [DEBUG   ] knowledge_base:598 - [KB] New family added: IMNCrew (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,823 [DEBUG   ] knowledge_base:598 - [KB] New family added: SilentRansomGroup (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,823 [DEBUG   ] knowledge_base:598 - [KB] New family added: SilentRansomGroup (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,826 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransombay (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,826 [DEBUG   ] knowledge_base:598 - [KB] New family added: ransombay (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,827 [DEBUG   ] knowledge_base:598 - [KB] New family added: blacklock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,827 [DEBUG   ] knowledge_base:598 - [KB] New family added: blacklock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,829 [DEBUG   ] knowledge_base:598 - [KB] New family added: worldleaks (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,829 [DEBUG   ] knowledge_base:598 - [KB] New family added: worldleaks (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,830 [DEBUG   ] knowledge_base:598 - [KB] New family added: direwolf (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,830 [DEBUG   ] knowledge_base:598 - [KB] New family added: direwolf (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,832 [DEBUG   ] knowledge_base:598 - [KB] New family added: datacarry (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,832 [DEBUG   ] knowledge_base:598 - [KB] New family added: datacarry (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,834 [DEBUG   ] knowledge_base:598 - [KB] New family added: global (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,834 [DEBUG   ] knowledge_base:598 - [KB] New family added: global (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,835 [DEBUG   ] knowledge_base:598 - [KB] New family added: walocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,835 [DEBUG   ] knowledge_base:598 - [KB] New family added: walocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,837 [DEBUG   ] knowledge_base:598 - [KB] New family added: teamxxx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,837 [DEBUG   ] knowledge_base:598 - [KB] New family added: teamxxx (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,838 [DEBUG   ] knowledge_base:598 - [KB] New family added: warlock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,838 [DEBUG   ] knowledge_base:598 - [KB] New family added: warlock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,841 [DEBUG   ] knowledge_base:598 - [KB] New family added: kawa4096 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,841 [DEBUG   ] knowledge_base:598 - [KB] New family added: kawa4096 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,843 [DEBUG   ] knowledge_base:598 - [KB] New family added: satanlockv2 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,843 [DEBUG   ] knowledge_base:598 - [KB] New family added: satanlockv2 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,844 [DEBUG   ] knowledge_base:598 - [KB] New family added: sinobi (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,844 [DEBUG   ] knowledge_base:598 - [KB] New family added: sinobi (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,845 [DEBUG   ] knowledge_base:598 - [KB] New family added: payoutsking (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,845 [DEBUG   ] knowledge_base:598 - [KB] New family added: payoutsking (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,847 [DEBUG   ] knowledge_base:598 - [KB] New family added: d4rk4rmy (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,847 [DEBUG   ] knowledge_base:598 - [KB] New family added: d4rk4rmy (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,848 [DEBUG   ] knowledge_base:598 - [KB] New family added: rebornvc (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,848 [DEBUG   ] knowledge_base:598 - [KB] New family added: rebornvc (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,849 [DEBUG   ] knowledge_base:598 - [KB] New family added: securotrop (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,849 [DEBUG   ] knowledge_base:598 - [KB] New family added: securotrop (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,850 [DEBUG   ] knowledge_base:598 - [KB] New family added: beast (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,850 [DEBUG   ] knowledge_base:598 - [KB] New family added: beast (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,852 [DEBUG   ] knowledge_base:598 - [KB] New family added: bqtlock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,852 [DEBUG   ] knowledge_base:598 - [KB] New family added: bqtlock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,853 [DEBUG   ] knowledge_base:598 - [KB] New family added: pear (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,853 [DEBUG   ] knowledge_base:598 - [KB] New family added: pear (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,856 [DEBUG   ] knowledge_base:598 - [KB] New family added: blacknevas (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,856 [DEBUG   ] knowledge_base:598 - [KB] New family added: blacknevas (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,858 [DEBUG   ] knowledge_base:598 - [KB] New family added: bluelocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,858 [DEBUG   ] knowledge_base:598 - [KB] New family added: bluelocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,860 [DEBUG   ] knowledge_base:598 - [KB] New family added: cephalus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,860 [DEBUG   ] knowledge_base:598 - [KB] New family added: cephalus (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,862 [DEBUG   ] knowledge_base:598 - [KB] New family added: promptlock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,862 [DEBUG   ] knowledge_base:598 - [KB] New family added: promptlock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,863 [DEBUG   ] knowledge_base:598 - [KB] New family added: desolator (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,863 [DEBUG   ] knowledge_base:598 - [KB] New family added: desolator (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,864 [DEBUG   ] knowledge_base:598 - [KB] New family added: lunalock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,864 [DEBUG   ] knowledge_base:598 - [KB] New family added: lunalock (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,866 [DEBUG   ] knowledge_base:598 - [KB] New family added: obscura (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,866 [DEBUG   ] knowledge_base:598 - [KB] New family added: obscura (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,868 [DEBUG   ] knowledge_base:598 - [KB] New family added: yurei (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,868 [DEBUG   ] knowledge_base:598 - [KB] New family added: yurei (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,870 [DEBUG   ] knowledge_base:598 - [KB] New family added: thegentlemen (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,870 [DEBUG   ] knowledge_base:598 - [KB] New family added: thegentlemen (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,873 [DEBUG   ] knowledge_base:598 - [KB] New family added: radar (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,873 [DEBUG   ] knowledge_base:598 - [KB] New family added: radar (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,875 [DEBUG   ] knowledge_base:598 - [KB] New family added: coinbasecartel (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,875 [DEBUG   ] knowledge_base:598 - [KB] New family added: coinbasecartel (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,877 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackshrantac (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,877 [DEBUG   ] knowledge_base:598 - [KB] New family added: blackshrantac (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,878 [DEBUG   ] knowledge_base:598 - [KB] New family added: shinyhunters (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,878 [DEBUG   ] knowledge_base:598 - [KB] New family added: shinyhunters (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,880 [DEBUG   ] knowledge_base:598 - [KB] New family added: kryptos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,880 [DEBUG   ] knowledge_base:598 - [KB] New family added: kryptos (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,881 [DEBUG   ] knowledge_base:598 - [KB] New family added: kyber (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,881 [DEBUG   ] knowledge_base:598 - [KB] New family added: kyber (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,883 [DEBUG   ] knowledge_base:598 - [KB] New family added: nasirsecurity (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,883 [DEBUG   ] knowledge_base:598 - [KB] New family added: nasirsecurity (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,884 [DEBUG   ] knowledge_base:598 - [KB] New family added: radiant (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,884 [DEBUG   ] knowledge_base:598 - [KB] New family added: radiant (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,886 [DEBUG   ] knowledge_base:598 - [KB] New family added: genesis (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,886 [DEBUG   ] knowledge_base:598 - [KB] New family added: genesis (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,888 [DEBUG   ] knowledge_base:598 - [KB] New family added: tengu (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,888 [DEBUG   ] knowledge_base:598 - [KB] New family added: tengu (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,889 [DEBUG   ] knowledge_base:598 - [KB] New family added: kazu (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,889 [DEBUG   ] knowledge_base:598 - [KB] New family added: kazu (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,891 [DEBUG   ] knowledge_base:598 - [KB] New family added: brotherhood (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,891 [DEBUG   ] knowledge_base:598 - [KB] New family added: brotherhood (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,893 [DEBUG   ] knowledge_base:598 - [KB] New family added: ShinySp1d3r (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,893 [DEBUG   ] knowledge_base:598 - [KB] New family added: ShinySp1d3r (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,895 [DEBUG   ] knowledge_base:598 - [KB] New family added: benzona (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,895 [DEBUG   ] knowledge_base:598 - [KB] New family added: benzona (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,896 [DEBUG   ] knowledge_base:598 - [KB] New family added: tridentlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,896 [DEBUG   ] knowledge_base:598 - [KB] New family added: tridentlocker (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,898 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockbit5 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,898 [DEBUG   ] knowledge_base:598 - [KB] New family added: lockbit5 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,899 [DEBUG   ] knowledge_base:598 - [KB] New family added: minteye (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,899 [DEBUG   ] knowledge_base:598 - [KB] New family added: minteye (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,900 [DEBUG   ] knowledge_base:598 - [KB] New family added: osiris (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,900 [DEBUG   ] knowledge_base:598 - [KB] New family added: osiris (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,902 [DEBUG   ] knowledge_base:598 - [KB] New family added: ms13089 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,902 [DEBUG   ] knowledge_base:598 - [KB] New family added: ms13089 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,904 [DEBUG   ] knowledge_base:598 - [KB] New family added: sicarii (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,904 [DEBUG   ] knowledge_base:598 - [KB] New family added: sicarii (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,906 [DEBUG   ] knowledge_base:598 - [KB] New family added: fletchen (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,906 [DEBUG   ] knowledge_base:598 - [KB] New family added: fletchen (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,908 [DEBUG   ] knowledge_base:598 - [KB] New family added: aware (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,908 [DEBUG   ] knowledge_base:598 - [KB] New family added: aware (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,910 [DEBUG   ] knowledge_base:598 - [KB] New family added: vect (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,910 [DEBUG   ] knowledge_base:598 - [KB] New family added: vect (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,912 [DEBUG   ] knowledge_base:598 - [KB] New family added: orion (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,912 [DEBUG   ] knowledge_base:598 - [KB] New family added: orion (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,914 [DEBUG   ] knowledge_base:598 - [KB] New family added: datakeeper (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,914 [DEBUG   ] knowledge_base:598 - [KB] New family added: datakeeper (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,915 [DEBUG   ] knowledge_base:598 - [KB] New family added: cry0 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,915 [DEBUG   ] knowledge_base:598 - [KB] New family added: cry0 (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,915 [DEBUG   ] knowledge_base:598 - [KB] New family added: 0apt (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,915 [DEBUG   ] knowledge_base:598 - [KB] New family added: 0apt (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,918 [DEBUG   ] knowledge_base:598 - [KB] New family added: thegreenbloodgroup (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,918 [DEBUG   ] knowledge_base:598 - [KB] New family added: thegreenbloodgroup (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,919 [DEBUG   ] knowledge_base:598 - [KB] New family added: insomnia (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,919 [DEBUG   ] knowledge_base:598 - [KB] New family added: insomnia (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,921 [DEBUG   ] knowledge_base:598 - [KB] New family added: bravox (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,921 [DEBUG   ] knowledge_base:598 - [KB] New family added: bravox (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,924 [DEBUG   ] knowledge_base:598 - [KB] New family added: reynolds (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,924 [DEBUG   ] knowledge_base:598 - [KB] New family added: reynolds (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,926 [DEBUG   ] knowledge_base:598 - [KB] New family added: payload (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,926 [DEBUG   ] knowledge_base:598 - [KB] New family added: payload (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,927 [DEBUG   ] knowledge_base:598 - [KB] New family added: kittykatkrew (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,927 [DEBUG   ] knowledge_base:598 - [KB] New family added: kittykatkrew (severity=MEDIUM, victims_30d=0)
+2026-02-23 03:13:23,929 [INFO    ] knowledge_base:600 - [KB] Enrichment complete: 7 existing families enriched, 314 new families added - KB total: 324 families
+2026-02-23 03:13:23,929 [INFO    ] knowledge_base:600 - [KB] Enrichment complete: 7 existing families enriched, 314 new families added - KB total: 324 families
+2026-02-23 03:13:23,991 [INFO    ] knowledge_base:759 - [KB] Cache saved: 324 families -> C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\data\kb_cache.json
+2026-02-23 03:13:23,991 [INFO    ] knowledge_base:759 - [KB] Cache saved: 324 families -> C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\data\kb_cache.json
+2026-02-23 03:13:23,993 [INFO    ] __main__:297 - [IOCCollector] Downloading threat intelligence feeds...
+2026-02-23 03:13:23,993 [INFO    ] __main__:297 - [IOCCollector] Downloading threat intelligence feeds...
+2026-02-23 03:13:23,995 [INFO    ] __main__:300 -   v Abuse.ch Ransomware IP Feed
+2026-02-23 03:13:23,995 [INFO    ] __main__:300 -   v Abuse.ch Ransomware IP Feed
+2026-02-23 03:13:23,996 [DEBUG   ] __main__:259 - [IOCCollector] GET https://ransomware.abuse.ch/feeds/ransomware_ip/
+2026-02-23 03:13:23,996 [DEBUG   ] __main__:259 - [IOCCollector] GET https://ransomware.abuse.ch/feeds/ransomware_ip/
+2026-02-23 03:13:24,156 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://ransomware.abuse.ch/feeds/ransomware_ip/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-23 03:13:24,156 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://ransomware.abuse.ch/feeds/ransomware_ip/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-23 03:13:24,157 [WARNING ] __main__:307 -     -> FAILED - skipping ransomware_ips
+2026-02-23 03:13:24,157 [WARNING ] __main__:307 -     -> FAILED - skipping ransomware_ips
+2026-02-23 03:13:24,158 [INFO    ] __main__:300 -   v URLhaus Malware URL Feed
+2026-02-23 03:13:24,158 [INFO    ] __main__:300 -   v URLhaus Malware URL Feed
+2026-02-23 03:13:24,158 [DEBUG   ] __main__:259 - [IOCCollector] GET https://urlhaus.abuse.ch/downloads/text_recent/
+2026-02-23 03:13:24,158 [DEBUG   ] __main__:259 - [IOCCollector] GET https://urlhaus.abuse.ch/downloads/text_recent/
+2026-02-23 03:13:26,426 [DEBUG   ] __main__:262 - [IOCCollector] Received 802,864 bytes
+2026-02-23 03:13:26,426 [DEBUG   ] __main__:262 - [IOCCollector] Received 802,864 bytes
+2026-02-23 03:13:26,503 [DEBUG   ] __main__:288 - [IOCCollector] urlhaus_urls: parsed 20954 new IOCs
+2026-02-23 03:13:26,503 [DEBUG   ] __main__:288 - [IOCCollector] urlhaus_urls: parsed 20954 new IOCs
+2026-02-23 03:13:26,505 [INFO    ] __main__:304 -     -> 20,954 IOCs loaded
+2026-02-23 03:13:26,505 [INFO    ] __main__:304 -     -> 20,954 IOCs loaded
+2026-02-23 03:13:26,505 [INFO    ] __main__:300 -   v Feodo Tracker IP Blocklist
+2026-02-23 03:13:26,505 [INFO    ] __main__:300 -   v Feodo Tracker IP Blocklist
+2026-02-23 03:13:26,505 [DEBUG   ] __main__:259 - [IOCCollector] GET https://feodotracker.abuse.ch/downloads/ipblocklist.txt
+2026-02-23 03:13:26,505 [DEBUG   ] __main__:259 - [IOCCollector] GET https://feodotracker.abuse.ch/downloads/ipblocklist.txt
+2026-02-23 03:13:27,443 [DEBUG   ] __main__:262 - [IOCCollector] Received 520 bytes
+2026-02-23 03:13:27,443 [DEBUG   ] __main__:262 - [IOCCollector] Received 520 bytes
+2026-02-23 03:13:27,443 [DEBUG   ] __main__:288 - [IOCCollector] feodo_ips: parsed 2 new IOCs
+2026-02-23 03:13:27,443 [DEBUG   ] __main__:288 - [IOCCollector] feodo_ips: parsed 2 new IOCs
+2026-02-23 03:13:27,449 [INFO    ] __main__:304 -     -> 2 IOCs loaded
+2026-02-23 03:13:27,449 [INFO    ] __main__:304 -     -> 2 IOCs loaded
+2026-02-23 03:13:27,449 [INFO    ] __main__:300 -   v MalwareBazaar Recent MD5 Hashes
+2026-02-23 03:13:27,449 [INFO    ] __main__:300 -   v MalwareBazaar Recent MD5 Hashes
+2026-02-23 03:13:27,449 [DEBUG   ] __main__:259 - [IOCCollector] GET https://bazaar.abuse.ch/export/txt/md5/recent/
+2026-02-23 03:13:27,449 [DEBUG   ] __main__:259 - [IOCCollector] GET https://bazaar.abuse.ch/export/txt/md5/recent/
+2026-02-23 03:13:28,592 [DEBUG   ] __main__:262 - [IOCCollector] Received 35,456 bytes
+2026-02-23 03:13:28,592 [DEBUG   ] __main__:262 - [IOCCollector] Received 35,456 bytes
+2026-02-23 03:13:28,601 [DEBUG   ] __main__:288 - [IOCCollector] bazaar_hashes: parsed 1028 new IOCs
+2026-02-23 03:13:28,601 [DEBUG   ] __main__:288 - [IOCCollector] bazaar_hashes: parsed 1028 new IOCs
+2026-02-23 03:13:28,602 [INFO    ] __main__:304 -     -> 1,028 IOCs loaded
+2026-02-23 03:13:28,602 [INFO    ] __main__:304 -     -> 1,028 IOCs loaded
+2026-02-23 03:13:28,603 [INFO    ] __main__:309 - [IOCCollector] Total IOCs collected: 21,984
+2026-02-23 03:13:28,603 [INFO    ] __main__:309 - [IOCCollector] Total IOCs collected: 21,984
+2026-02-23 03:13:29,096 [DEBUG   ] __main__:248 - [IOCCollector] Cached 21984 IOCs -> ioc_cache.json
+2026-02-23 03:13:29,096 [DEBUG   ] __main__:248 - [IOCCollector] Cached 21984 IOCs -> ioc_cache.json
+2026-02-23 03:13:29,111 [INFO    ] __main__:377 - [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-02-23 03:13:29,111 [INFO    ] __main__:377 - [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-02-23 03:13:29,112 [INFO    ] __main__:461 - [DetectionEngine] Scanning: real_ioc_test.log
+2026-02-23 03:13:29,112 [INFO    ] __main__:461 - [DetectionEngine] Scanning: real_ioc_test.log
+2026-02-23 03:13:29,112 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,112 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,113 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,113 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,113 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,113 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,113 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,113 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,114 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,114 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,114 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,114 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,115 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,115 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,116 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,116 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,116 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,116 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,117 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.217.14.196
+2026-02-23 03:13:29,117 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.217.14.196
+2026-02-23 03:13:29,118 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,118 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,118 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.217.14.196
+2026-02-23 03:13:29,118 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.217.14.196
+2026-02-23 03:13:29,119 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,119 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,119 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:13.107.42.14
+2026-02-23 03:13:29,119 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:13.107.42.14
+2026-02-23 03:13:29,119 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,119 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,121 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:13.107.42.14
+2026-02-23 03:13:29,121 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:13.107.42.14
+2026-02-23 03:13:29,122 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.112
+2026-02-23 03:13:29,122 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.112
+2026-02-23 03:13:29,124 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:52.114.128.9
+2026-02-23 03:13:29,124 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:52.114.128.9
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:52.114.128.9
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:52.114.128.9
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-23 03:13:29,124 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:8.8.8.8
+2026-02-23 03:13:29,124 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:8.8.8.8
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:8.8.8.8
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:8.8.8.8
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.67
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.67
+2026-02-23 03:13:29,124 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:1.1.1.1
+2026-02-23 03:13:29,124 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:1.1.1.1
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:1.1.1.1
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:1.1.1.1
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,124 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:178.62.3.223
+2026-02-23 03:13:29,124 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:178.62.3.223
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:178.62.3.223 (source=feodo_ips)
+2026-02-23 03:13:29,124 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:178.62.3.223 (source=feodo_ips)
+2026-02-23 03:13:29,130 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-23 03:13:29,130 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-23 03:13:29,130 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:178.62.3.223
+2026-02-23 03:13:29,130 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:178.62.3.223
+2026-02-23 03:13:29,131 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,131 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,131 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:178.62.3.223 (source=feodo_ips)
+2026-02-23 03:13:29,131 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:178.62.3.223 (source=feodo_ips)
+2026-02-23 03:13:29,131 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-23 03:13:29,131 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-23 03:13:29,131 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:162.243.103.246
+2026-02-23 03:13:29,131 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:162.243.103.246
+2026-02-23 03:13:29,132 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,132 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,132 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:162.243.103.246 (source=feodo_ips)
+2026-02-23 03:13:29,132 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:162.243.103.246 (source=feodo_ips)
+2026-02-23 03:13:29,132 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,132 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,132 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.232.59.14
+2026-02-23 03:13:29,132 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.232.59.14
+2026-02-23 03:13:29,132 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,132 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,133 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.232.59.14
+2026-02-23 03:13:29,133 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.232.59.14
+2026-02-23 03:13:29,133 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-23 03:13:29,133 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-23 03:13:29,134 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.232.59.14
+2026-02-23 03:13:29,134 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.232.59.14
+2026-02-23 03:13:29,134 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,134 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,136 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.232.59.14
+2026-02-23 03:13:29,136 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.232.59.14
+2026-02-23 03:13:29,137 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,137 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,137 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,137 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,137 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,137 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,138 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:61.136.87.219
+2026-02-23 03:13:29,138 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:61.136.87.219
+2026-02-23 03:13:29,140 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://61.136.87.219:40215/i
+2026-02-23 03:13:29,140 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://61.136.87.219:40215/i
+2026-02-23 03:13:29,141 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:61.136.87.219:40215
+2026-02-23 03:13:29,141 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:61.136.87.219:40215
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:61.136.87.219
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:61.136.87.219
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:61.136.87.219:40215
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:61.136.87.219:40215
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://61.136.87.219:40215/i (source=urlhaus_urls)
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://61.136.87.219:40215/i (source=urlhaus_urls)
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,142 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:61.136.87.219
+2026-02-23 03:13:29,142 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:61.136.87.219
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,142 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,143 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:61.136.87.219
+2026-02-23 03:13:29,143 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:61.136.87.219
+2026-02-23 03:13:29,143 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-23 03:13:29,143 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-23 03:13:29,143 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:91.92.242.83
+2026-02-23 03:13:29,143 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:91.92.242.83
+2026-02-23 03:13:29,143 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://91.92.242.83/no_killer/aqua.mpsl
+2026-02-23 03:13:29,143 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://91.92.242.83/no_killer/aqua.mpsl
+2026-02-23 03:13:29,144 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:91.92.242.83
+2026-02-23 03:13:29,144 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:91.92.242.83
+2026-02-23 03:13:29,144 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,144 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,144 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:91.92.242.83
+2026-02-23 03:13:29,144 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:91.92.242.83
+2026-02-23 03:13:29,144 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:91.92.242.83
+2026-02-23 03:13:29,144 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:91.92.242.83
+2026-02-23 03:13:29,145 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  url:http://91.92.242.83/no_killer/Aqua.mpsl
+2026-02-23 03:13:29,145 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  url:http://91.92.242.83/no_killer/Aqua.mpsl
+2026-02-23 03:13:29,145 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,145 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,146 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:91.92.242.83
+2026-02-23 03:13:29,146 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:91.92.242.83
+2026-02-23 03:13:29,147 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,147 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,147 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:91.92.242.83
+2026-02-23 03:13:29,147 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:91.92.242.83
+2026-02-23 03:13:29,147 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.67
+2026-02-23 03:13:29,147 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.67
+2026-02-23 03:13:29,147 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:59.97.249.210
+2026-02-23 03:13:29,147 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:59.97.249.210
+2026-02-23 03:13:29,147 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://59.97.249.210:39284/bin.sh
+2026-02-23 03:13:29,147 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://59.97.249.210:39284/bin.sh
+2026-02-23 03:13:29,149 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:59.97.249.210:39284
+2026-02-23 03:13:29,149 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:59.97.249.210:39284
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:59.97.249.210
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:59.97.249.210
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:59.97.249.210:39284
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:59.97.249.210:39284
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://59.97.249.210:39284/bin.sh (source=urlhaus_urls)
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://59.97.249.210:39284/bin.sh (source=urlhaus_urls)
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,149 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,150 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:59.97.249.210
+2026-02-23 03:13:29,150 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:59.97.249.210
+2026-02-23 03:13:29,150 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,150 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,150 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:59.97.249.210
+2026-02-23 03:13:29,150 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:59.97.249.210
+2026-02-23 03:13:29,150 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-23 03:13:29,150 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-23 03:13:29,151 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:123.11.75.196
+2026-02-23 03:13:29,151 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:123.11.75.196
+2026-02-23 03:13:29,151 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://123.11.75.196:50879/bin.sh
+2026-02-23 03:13:29,151 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://123.11.75.196:50879/bin.sh
+2026-02-23 03:13:29,151 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:123.11.75.196:50879
+2026-02-23 03:13:29,151 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:123.11.75.196:50879
+2026-02-23 03:13:29,151 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,151 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,152 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:123.11.75.196
+2026-02-23 03:13:29,152 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:123.11.75.196
+2026-02-23 03:13:29,152 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:123.11.75.196:50879
+2026-02-23 03:13:29,152 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:123.11.75.196:50879
+2026-02-23 03:13:29,152 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://123.11.75.196:50879/bin.sh (source=urlhaus_urls)
+2026-02-23 03:13:29,152 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://123.11.75.196:50879/bin.sh (source=urlhaus_urls)
+2026-02-23 03:13:29,152 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.88
+2026-02-23 03:13:29,152 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.88
+2026-02-23 03:13:29,152 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:123.11.75.196
+2026-02-23 03:13:29,152 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:123.11.75.196
+2026-02-23 03:13:29,153 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,153 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,153 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:123.11.75.196
+2026-02-23 03:13:29,153 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:123.11.75.196
+2026-02-23 03:13:29,154 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,154 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,154 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://vz3l6wq4.xyz:808/linux_386
+2026-02-23 03:13:29,154 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://vz3l6wq4.xyz:808/linux_386
+2026-02-23 03:13:29,155 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz:808
+2026-02-23 03:13:29,155 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz:808
+2026-02-23 03:13:29,155 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz
+2026-02-23 03:13:29,155 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz
+2026-02-23 03:13:29,155 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=2 hash=0 url=1
+2026-02-23 03:13:29,155 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=2 hash=0 url=1
+2026-02-23 03:13:29,156 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz:808
+2026-02-23 03:13:29,156 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz:808
+2026-02-23 03:13:29,156 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz
+2026-02-23 03:13:29,156 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz
+2026-02-23 03:13:29,157 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://vz3l6wq4.xyz:808/linux_386 (source=urlhaus_urls)
+2026-02-23 03:13:29,157 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://vz3l6wq4.xyz:808/linux_386 (source=urlhaus_urls)
+2026-02-23 03:13:29,158 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-23 03:13:29,158 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-23 03:13:29,158 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz
+2026-02-23 03:13:29,158 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz
+2026-02-23 03:13:29,158 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=1 hash=0 url=0
+2026-02-23 03:13:29,158 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=1 hash=0 url=0
+2026-02-23 03:13:29,158 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz
+2026-02-23 03:13:29,158 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz
+2026-02-23 03:13:29,159 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.88
+2026-02-23 03:13:29,159 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.88
+2026-02-23 03:13:29,159 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:107.172.230.231
+2026-02-23 03:13:29,159 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:107.172.230.231
+2026-02-23 03:13:29,159 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://107.172.230.231/sdxkzx_unxpoe282.arm5
+2026-02-23 03:13:29,159 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://107.172.230.231/sdxkzx_unxpoe282.arm5
+2026-02-23 03:13:29,159 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:107.172.230.231
+2026-02-23 03:13:29,159 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:107.172.230.231
+2026-02-23 03:13:29,159 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,159 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-23 03:13:29,159 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:107.172.230.231
+2026-02-23 03:13:29,159 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:107.172.230.231
+2026-02-23 03:13:29,160 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:107.172.230.231
+2026-02-23 03:13:29,160 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:107.172.230.231
+2026-02-23 03:13:29,160 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://107.172.230.231/sdxkzX_UNXPOE282.arm5 (source=urlhaus_urls)
+2026-02-23 03:13:29,160 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://107.172.230.231/sdxkzX_UNXPOE282.arm5 (source=urlhaus_urls)
+2026-02-23 03:13:29,160 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,160 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-23 03:13:29,160 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:107.172.230.231
+2026-02-23 03:13:29,160 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:107.172.230.231
+2026-02-23 03:13:29,160 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,160 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:107.172.230.231
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:107.172.230.231
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.46
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.46
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.47
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.47
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,161 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,168 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.48
+2026-02-23 03:13:29,168 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.48
+2026-02-23 03:13:29,168 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,168 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,170 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,170 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,172 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,172 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-23 03:13:29,173 [INFO    ] __main__:477 - [DetectionEngine] real_ioc_test.log: 42 lines scanned, 8 IOC match(es)
+2026-02-23 03:13:29,173 [INFO    ] __main__:477 - [DetectionEngine] real_ioc_test.log: 42 lines scanned, 8 IOC match(es)
+2026-02-23 03:13:29,173 [DEBUG   ] __main__:529 - [AlertManager] Classified as Feodo via pattern 'feodo'
+2026-02-23 03:13:29,173 [DEBUG   ] __main__:529 - [AlertManager] Classified as Feodo via pattern 'feodo'
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [HIGH] ip:178.62.3.223 -> Feodo
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [HIGH] ip:178.62.3.223 -> Feodo
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:513 - [AlertManager] Duplicate suppressed (window): ip:178.62.3.223
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:513 - [AlertManager] Duplicate suppressed (window): ip:178.62.3.223
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:529 - [AlertManager] Classified as Feodo via pattern 'feodo'
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:529 - [AlertManager] Classified as Feodo via pattern 'feodo'
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [HIGH] ip:162.243.103.246 -> Feodo
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [HIGH] ip:162.243.103.246 -> Feodo
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,175 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://61.136.87.219:40215/i -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://61.136.87.219:40215/i -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://59.97.249.210:39284/bin.sh -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://59.97.249.210:39284/bin.sh -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://123.11.75.196:50879/bin.sh -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://123.11.75.196:50879/bin.sh -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://vz3l6wq4.xyz:808/linux_386 -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://vz3l6wq4.xyz:808/linux_386 -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://107.172.230.231/sdxkzX_UNXPOE282.arm5 -> Generic
+2026-02-23 03:13:29,177 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://107.172.230.231/sdxkzX_UNXPOE282.arm5 -> Generic
+2026-02-23 03:13:29,186 [INFO    ] __main__:705 - [Report] HTML: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260223_021329.html
+2026-02-23 03:13:29,186 [INFO    ] __main__:705 - [Report] HTML: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260223_021329.html
+2026-02-23 03:13:29,189 [INFO    ] __main__:734 - [Report] CSV: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260223_021329.csv
+2026-02-23 03:13:29,189 [INFO    ] __main__:734 - [Report] CSV: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260223_021329.csv
+2026-02-23 03:13:29,191 [INFO    ] __main__:806 - [Report] Executive Summary: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260223_021329.txt
+2026-02-23 03:13:29,191 [INFO    ] __main__:806 - [Report] Executive Summary: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260223_021329.txt
+2026-02-28 13:37:27,778 [DEBUG   ] __main__:113 - Debug mode ACTIVE - all internal decisions will be logged
+2026-02-28 13:37:27,778 [DEBUG   ] __main__:113 - Debug mode ACTIVE - all internal decisions will be logged
+2026-02-28 13:37:27,780 [DEBUG   ] knowledge_base:636 - [KB] Resolved update mode: skip
+2026-02-28 13:37:27,780 [DEBUG   ] knowledge_base:636 - [KB] Resolved update mode: skip
+2026-02-28 13:37:27,789 [INFO    ] knowledge_base:730 - [KB] Loaded 324 families from cache
+2026-02-28 13:37:27,789 [INFO    ] knowledge_base:730 - [KB] Loaded 324 families from cache
+2026-02-28 13:37:27,793 [DEBUG   ] __main__:242 - [IOCCollector] Cache age: 130.4h (TTL=6h)
+2026-02-28 13:37:27,793 [DEBUG   ] __main__:242 - [IOCCollector] Cache age: 130.4h (TTL=6h)
+2026-02-28 13:37:27,795 [INFO    ] __main__:297 - [IOCCollector] Downloading threat intelligence feeds...
+2026-02-28 13:37:27,795 [INFO    ] __main__:297 - [IOCCollector] Downloading threat intelligence feeds...
+2026-02-28 13:37:27,796 [INFO    ] __main__:300 -   v Abuse.ch Ransomware IP Feed
+2026-02-28 13:37:27,796 [INFO    ] __main__:300 -   v Abuse.ch Ransomware IP Feed
+2026-02-28 13:37:27,797 [DEBUG   ] __main__:259 - [IOCCollector] GET https://ransomware.abuse.ch/feeds/ransomware_ip/
+2026-02-28 13:37:27,797 [DEBUG   ] __main__:259 - [IOCCollector] GET https://ransomware.abuse.ch/feeds/ransomware_ip/
+2026-02-28 13:37:27,849 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://ransomware.abuse.ch/feeds/ransomware_ip/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-28 13:37:27,849 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://ransomware.abuse.ch/feeds/ransomware_ip/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-28 13:37:27,850 [WARNING ] __main__:307 -     -> FAILED - skipping ransomware_ips
+2026-02-28 13:37:27,850 [WARNING ] __main__:307 -     -> FAILED - skipping ransomware_ips
+2026-02-28 13:37:27,850 [INFO    ] __main__:300 -   v URLhaus Malware URL Feed
+2026-02-28 13:37:27,850 [INFO    ] __main__:300 -   v URLhaus Malware URL Feed
+2026-02-28 13:37:27,851 [DEBUG   ] __main__:259 - [IOCCollector] GET https://urlhaus.abuse.ch/downloads/text_recent/
+2026-02-28 13:37:27,851 [DEBUG   ] __main__:259 - [IOCCollector] GET https://urlhaus.abuse.ch/downloads/text_recent/
+2026-02-28 13:37:27,853 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://urlhaus.abuse.ch/downloads/text_recent/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-28 13:37:27,853 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://urlhaus.abuse.ch/downloads/text_recent/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-28 13:37:27,854 [WARNING ] __main__:307 -     -> FAILED - skipping urlhaus_urls
+2026-02-28 13:37:27,854 [WARNING ] __main__:307 -     -> FAILED - skipping urlhaus_urls
+2026-02-28 13:37:27,854 [INFO    ] __main__:300 -   v Feodo Tracker IP Blocklist
+2026-02-28 13:37:27,854 [INFO    ] __main__:300 -   v Feodo Tracker IP Blocklist
+2026-02-28 13:37:27,854 [DEBUG   ] __main__:259 - [IOCCollector] GET https://feodotracker.abuse.ch/downloads/ipblocklist.txt
+2026-02-28 13:37:27,854 [DEBUG   ] __main__:259 - [IOCCollector] GET https://feodotracker.abuse.ch/downloads/ipblocklist.txt
+2026-02-28 13:37:27,856 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://feodotracker.abuse.ch/downloads/ipblocklist.txt): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-28 13:37:27,856 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://feodotracker.abuse.ch/downloads/ipblocklist.txt): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-28 13:37:27,857 [WARNING ] __main__:307 -     -> FAILED - skipping feodo_ips
+2026-02-28 13:37:27,857 [WARNING ] __main__:307 -     -> FAILED - skipping feodo_ips
+2026-02-28 13:37:27,858 [INFO    ] __main__:300 -   v MalwareBazaar Recent MD5 Hashes
+2026-02-28 13:37:27,858 [INFO    ] __main__:300 -   v MalwareBazaar Recent MD5 Hashes
+2026-02-28 13:37:27,859 [DEBUG   ] __main__:259 - [IOCCollector] GET https://bazaar.abuse.ch/export/txt/md5/recent/
+2026-02-28 13:37:27,859 [DEBUG   ] __main__:259 - [IOCCollector] GET https://bazaar.abuse.ch/export/txt/md5/recent/
+2026-02-28 13:37:27,860 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://bazaar.abuse.ch/export/txt/md5/recent/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-28 13:37:27,860 [WARNING ] __main__:265 - [IOCCollector] Fetch failed (https://bazaar.abuse.ch/export/txt/md5/recent/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-28 13:37:27,861 [WARNING ] __main__:307 -     -> FAILED - skipping bazaar_hashes
+2026-02-28 13:37:27,861 [WARNING ] __main__:307 -     -> FAILED - skipping bazaar_hashes
+2026-02-28 13:37:27,861 [INFO    ] __main__:309 - [IOCCollector] Total IOCs collected: 0
+2026-02-28 13:37:27,861 [INFO    ] __main__:309 - [IOCCollector] Total IOCs collected: 0
+2026-02-28 13:37:27,862 [WARNING ] __main__:314 - [IOCCollector] All feeds failed - falling back to cache
+2026-02-28 13:37:27,862 [WARNING ] __main__:314 - [IOCCollector] All feeds failed - falling back to cache
+2026-02-28 13:37:27,977 [INFO    ] __main__:254 - [IOCCollector] Loaded 21,984 IOCs from cache
+2026-02-28 13:37:27,977 [INFO    ] __main__:254 - [IOCCollector] Loaded 21,984 IOCs from cache
+2026-02-28 13:37:27,995 [INFO    ] __main__:377 - [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-02-28 13:37:27,995 [INFO    ] __main__:377 - [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-02-28 13:37:27,996 [INFO    ] __main__:461 - [DetectionEngine] Scanning: real_ioc_test.log
+2026-02-28 13:37:27,996 [INFO    ] __main__:461 - [DetectionEngine] Scanning: real_ioc_test.log
+2026-02-28 13:37:27,996 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,996 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,996 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,996 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,997 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,997 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,997 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,997 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,998 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,998 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,998 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,998 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,998 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,998 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,999 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:27,999 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,000 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,000 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,000 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.217.14.196
+2026-02-28 13:37:28,000 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.217.14.196
+2026-02-28 13:37:28,001 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,001 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,001 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.217.14.196
+2026-02-28 13:37:28,001 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.217.14.196
+2026-02-28 13:37:28,002 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,002 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,002 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:13.107.42.14
+2026-02-28 13:37:28,002 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:13.107.42.14
+2026-02-28 13:37:28,003 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,003 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,003 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:13.107.42.14
+2026-02-28 13:37:28,003 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:13.107.42.14
+2026-02-28 13:37:28,004 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.112
+2026-02-28 13:37:28,004 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.112
+2026-02-28 13:37:28,005 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:52.114.128.9
+2026-02-28 13:37:28,005 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:52.114.128.9
+2026-02-28 13:37:28,007 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,007 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,007 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:52.114.128.9
+2026-02-28 13:37:28,007 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:52.114.128.9
+2026-02-28 13:37:28,008 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-28 13:37:28,008 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-28 13:37:28,009 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:8.8.8.8
+2026-02-28 13:37:28,009 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:8.8.8.8
+2026-02-28 13:37:28,009 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,009 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,010 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:8.8.8.8
+2026-02-28 13:37:28,010 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:8.8.8.8
+2026-02-28 13:37:28,011 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.67
+2026-02-28 13:37:28,011 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.67
+2026-02-28 13:37:28,011 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:1.1.1.1
+2026-02-28 13:37:28,011 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:1.1.1.1
+2026-02-28 13:37:28,012 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,012 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,012 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:1.1.1.1
+2026-02-28 13:37:28,012 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:1.1.1.1
+2026-02-28 13:37:28,013 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,013 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,014 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,014 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,014 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,014 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,015 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:178.62.3.223
+2026-02-28 13:37:28,015 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:178.62.3.223
+2026-02-28 13:37:28,015 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,015 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,016 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:178.62.3.223 (source=feodo_ips)
+2026-02-28 13:37:28,016 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:178.62.3.223 (source=feodo_ips)
+2026-02-28 13:37:28,016 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-28 13:37:28,016 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-28 13:37:28,017 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:178.62.3.223
+2026-02-28 13:37:28,017 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:178.62.3.223
+2026-02-28 13:37:28,017 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,017 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,017 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:178.62.3.223 (source=feodo_ips)
+2026-02-28 13:37:28,017 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:178.62.3.223 (source=feodo_ips)
+2026-02-28 13:37:28,019 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-28 13:37:28,019 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-28 13:37:28,019 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:162.243.103.246
+2026-02-28 13:37:28,019 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:162.243.103.246
+2026-02-28 13:37:28,019 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,019 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,020 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:162.243.103.246 (source=feodo_ips)
+2026-02-28 13:37:28,020 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH ip:162.243.103.246 (source=feodo_ips)
+2026-02-28 13:37:28,021 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,021 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,021 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.232.59.14
+2026-02-28 13:37:28,021 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.232.59.14
+2026-02-28 13:37:28,022 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,022 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,024 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.232.59.14
+2026-02-28 13:37:28,024 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.232.59.14
+2026-02-28 13:37:28,025 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-28 13:37:28,025 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-28 13:37:28,025 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.232.59.14
+2026-02-28 13:37:28,025 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:172.232.59.14
+2026-02-28 13:37:28,026 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,026 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,027 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.232.59.14
+2026-02-28 13:37:28,027 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:172.232.59.14
+2026-02-28 13:37:28,027 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,027 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,028 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,028 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,028 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,028 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,029 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:61.136.87.219
+2026-02-28 13:37:28,029 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:61.136.87.219
+2026-02-28 13:37:28,029 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://61.136.87.219:40215/i
+2026-02-28 13:37:28,029 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://61.136.87.219:40215/i
+2026-02-28 13:37:28,031 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:61.136.87.219:40215
+2026-02-28 13:37:28,031 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:61.136.87.219:40215
+2026-02-28 13:37:28,033 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,033 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,034 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:61.136.87.219
+2026-02-28 13:37:28,034 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:61.136.87.219
+2026-02-28 13:37:28,035 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:61.136.87.219:40215
+2026-02-28 13:37:28,035 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:61.136.87.219:40215
+2026-02-28 13:37:28,036 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://61.136.87.219:40215/i (source=urlhaus_urls)
+2026-02-28 13:37:28,036 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://61.136.87.219:40215/i (source=urlhaus_urls)
+2026-02-28 13:37:28,037 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,037 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,038 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:61.136.87.219
+2026-02-28 13:37:28,038 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:61.136.87.219
+2026-02-28 13:37:28,038 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,038 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,041 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:61.136.87.219
+2026-02-28 13:37:28,041 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:61.136.87.219
+2026-02-28 13:37:28,042 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-28 13:37:28,042 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-28 13:37:28,042 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:91.92.242.83
+2026-02-28 13:37:28,042 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:91.92.242.83
+2026-02-28 13:37:28,043 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://91.92.242.83/no_killer/aqua.mpsl
+2026-02-28 13:37:28,043 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://91.92.242.83/no_killer/aqua.mpsl
+2026-02-28 13:37:28,043 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:91.92.242.83
+2026-02-28 13:37:28,043 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:91.92.242.83
+2026-02-28 13:37:28,045 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,045 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,045 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:91.92.242.83
+2026-02-28 13:37:28,045 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:91.92.242.83
+2026-02-28 13:37:28,045 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:91.92.242.83
+2026-02-28 13:37:28,045 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:91.92.242.83
+2026-02-28 13:37:28,047 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  url:http://91.92.242.83/no_killer/Aqua.mpsl
+2026-02-28 13:37:28,047 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  url:http://91.92.242.83/no_killer/Aqua.mpsl
+2026-02-28 13:37:28,047 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,047 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,048 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:91.92.242.83
+2026-02-28 13:37:28,048 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:91.92.242.83
+2026-02-28 13:37:28,048 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,048 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,049 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:91.92.242.83
+2026-02-28 13:37:28,049 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:91.92.242.83
+2026-02-28 13:37:28,049 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.67
+2026-02-28 13:37:28,049 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.67
+2026-02-28 13:37:28,049 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:59.97.249.210
+2026-02-28 13:37:28,049 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:59.97.249.210
+2026-02-28 13:37:28,050 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://59.97.249.210:39284/bin.sh
+2026-02-28 13:37:28,050 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://59.97.249.210:39284/bin.sh
+2026-02-28 13:37:28,050 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:59.97.249.210:39284
+2026-02-28 13:37:28,050 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:59.97.249.210:39284
+2026-02-28 13:37:28,051 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,051 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,051 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:59.97.249.210
+2026-02-28 13:37:28,051 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:59.97.249.210
+2026-02-28 13:37:28,051 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:59.97.249.210:39284
+2026-02-28 13:37:28,051 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:59.97.249.210:39284
+2026-02-28 13:37:28,052 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://59.97.249.210:39284/bin.sh (source=urlhaus_urls)
+2026-02-28 13:37:28,052 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://59.97.249.210:39284/bin.sh (source=urlhaus_urls)
+2026-02-28 13:37:28,054 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,054 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,055 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:59.97.249.210
+2026-02-28 13:37:28,055 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:59.97.249.210
+2026-02-28 13:37:28,057 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,057 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,058 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:59.97.249.210
+2026-02-28 13:37:28,058 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:59.97.249.210
+2026-02-28 13:37:28,059 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-28 13:37:28,059 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.2.200
+2026-02-28 13:37:28,059 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:123.11.75.196
+2026-02-28 13:37:28,059 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:123.11.75.196
+2026-02-28 13:37:28,060 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://123.11.75.196:50879/bin.sh
+2026-02-28 13:37:28,060 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://123.11.75.196:50879/bin.sh
+2026-02-28 13:37:28,061 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:123.11.75.196:50879
+2026-02-28 13:37:28,061 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:123.11.75.196:50879
+2026-02-28 13:37:28,062 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,062 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,063 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:123.11.75.196
+2026-02-28 13:37:28,063 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:123.11.75.196
+2026-02-28 13:37:28,063 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:123.11.75.196:50879
+2026-02-28 13:37:28,063 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:123.11.75.196:50879
+2026-02-28 13:37:28,064 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://123.11.75.196:50879/bin.sh (source=urlhaus_urls)
+2026-02-28 13:37:28,064 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://123.11.75.196:50879/bin.sh (source=urlhaus_urls)
+2026-02-28 13:37:28,065 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.88
+2026-02-28 13:37:28,065 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.88
+2026-02-28 13:37:28,065 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:123.11.75.196
+2026-02-28 13:37:28,065 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:123.11.75.196
+2026-02-28 13:37:28,065 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,065 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,066 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:123.11.75.196
+2026-02-28 13:37:28,066 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:123.11.75.196
+2026-02-28 13:37:28,066 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,066 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,067 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://vz3l6wq4.xyz:808/linux_386
+2026-02-28 13:37:28,067 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://vz3l6wq4.xyz:808/linux_386
+2026-02-28 13:37:28,068 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz:808
+2026-02-28 13:37:28,068 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz:808
+2026-02-28 13:37:28,068 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz
+2026-02-28 13:37:28,068 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz
+2026-02-28 13:37:28,069 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=2 hash=0 url=1
+2026-02-28 13:37:28,069 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=2 hash=0 url=1
+2026-02-28 13:37:28,070 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz:808
+2026-02-28 13:37:28,070 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz:808
+2026-02-28 13:37:28,071 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz
+2026-02-28 13:37:28,071 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz
+2026-02-28 13:37:28,071 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://vz3l6wq4.xyz:808/linux_386 (source=urlhaus_urls)
+2026-02-28 13:37:28,071 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://vz3l6wq4.xyz:808/linux_386 (source=urlhaus_urls)
+2026-02-28 13:37:28,072 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-28 13:37:28,072 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 172.16.4.20
+2026-02-28 13:37:28,073 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz
+2026-02-28 13:37:28,073 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:vz3l6wq4.xyz
+2026-02-28 13:37:28,075 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=1 hash=0 url=0
+2026-02-28 13:37:28,075 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=1 hash=0 url=0
+2026-02-28 13:37:28,076 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz
+2026-02-28 13:37:28,076 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:vz3l6wq4.xyz
+2026-02-28 13:37:28,077 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.88
+2026-02-28 13:37:28,077 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.88
+2026-02-28 13:37:28,078 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:107.172.230.231
+2026-02-28 13:37:28,078 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:107.172.230.231
+2026-02-28 13:37:28,079 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://107.172.230.231/sdxkzx_unxpoe282.arm5
+2026-02-28 13:37:28,079 [DEBUG   ] allowlist:56 - [Allowlist] MISS  url:http://107.172.230.231/sdxkzx_unxpoe282.arm5
+2026-02-28 13:37:28,080 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:107.172.230.231
+2026-02-28 13:37:28,080 [DEBUG   ] allowlist:56 - [Allowlist] MISS  domain:107.172.230.231
+2026-02-28 13:37:28,080 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,080 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=1 hash=0 url=1
+2026-02-28 13:37:28,081 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:107.172.230.231
+2026-02-28 13:37:28,081 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:107.172.230.231
+2026-02-28 13:37:28,081 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:107.172.230.231
+2026-02-28 13:37:28,081 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  domain:107.172.230.231
+2026-02-28 13:37:28,082 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://107.172.230.231/sdxkzX_UNXPOE282.arm5 (source=urlhaus_urls)
+2026-02-28 13:37:28,082 [DEBUG   ] __main__:443 - [DetectionEngine] MATCH url:http://107.172.230.231/sdxkzX_UNXPOE282.arm5 (source=urlhaus_urls)
+2026-02-28 13:37:28,082 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,082 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.3.5
+2026-02-28 13:37:28,083 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:107.172.230.231
+2026-02-28 13:37:28,083 [DEBUG   ] allowlist:56 - [Allowlist] MISS  ip:107.172.230.231
+2026-02-28 13:37:28,083 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,083 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=1 domain=0 hash=0 url=0
+2026-02-28 13:37:28,084 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:107.172.230.231
+2026-02-28 13:37:28,084 [DEBUG   ] __main__:445 - [DetectionEngine] MISS  ip:107.172.230.231
+2026-02-28 13:37:28,084 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,084 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,084 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,084 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,085 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,085 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.45
+2026-02-28 13:37:28,086 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,086 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,086 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.46
+2026-02-28 13:37:28,086 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.46
+2026-02-28 13:37:28,087 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,087 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,088 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.47
+2026-02-28 13:37:28,088 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.47
+2026-02-28 13:37:28,089 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,089 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,090 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.48
+2026-02-28 13:37:28,090 [DEBUG   ] __main__:384 - [DetectionEngine] Private IP filtered: 10.10.1.48
+2026-02-28 13:37:28,091 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,091 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,092 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,092 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,093 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,093 [DEBUG   ] __main__:431 - [DetectionEngine] Extracted candidates: ip=0 domain=0 hash=0 url=0
+2026-02-28 13:37:28,093 [INFO    ] __main__:477 - [DetectionEngine] real_ioc_test.log: 42 lines scanned, 8 IOC match(es)
+2026-02-28 13:37:28,093 [INFO    ] __main__:477 - [DetectionEngine] real_ioc_test.log: 42 lines scanned, 8 IOC match(es)
+2026-02-28 13:37:28,095 [DEBUG   ] __main__:529 - [AlertManager] Classified as Feodo via pattern 'feodo'
+2026-02-28 13:37:28,095 [DEBUG   ] __main__:529 - [AlertManager] Classified as Feodo via pattern 'feodo'
+2026-02-28 13:37:28,096 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [HIGH] ip:178.62.3.223 -> Feodo
+2026-02-28 13:37:28,096 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [HIGH] ip:178.62.3.223 -> Feodo
+2026-02-28 13:37:28,097 [DEBUG   ] __main__:513 - [AlertManager] Duplicate suppressed (window): ip:178.62.3.223
+2026-02-28 13:37:28,097 [DEBUG   ] __main__:513 - [AlertManager] Duplicate suppressed (window): ip:178.62.3.223
+2026-02-28 13:37:28,097 [DEBUG   ] __main__:529 - [AlertManager] Classified as Feodo via pattern 'feodo'
+2026-02-28 13:37:28,097 [DEBUG   ] __main__:529 - [AlertManager] Classified as Feodo via pattern 'feodo'
+2026-02-28 13:37:28,098 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [HIGH] ip:162.243.103.246 -> Feodo
+2026-02-28 13:37:28,098 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [HIGH] ip:162.243.103.246 -> Feodo
+2026-02-28 13:37:28,099 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,099 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,100 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://61.136.87.219:40215/i -> Generic
+2026-02-28 13:37:28,100 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://61.136.87.219:40215/i -> Generic
+2026-02-28 13:37:28,100 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,100 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,101 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://59.97.249.210:39284/bin.sh -> Generic
+2026-02-28 13:37:28,101 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://59.97.249.210:39284/bin.sh -> Generic
+2026-02-28 13:37:28,101 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,101 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,102 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://123.11.75.196:50879/bin.sh -> Generic
+2026-02-28 13:37:28,102 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://123.11.75.196:50879/bin.sh -> Generic
+2026-02-28 13:37:28,102 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,102 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,103 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://vz3l6wq4.xyz:808/linux_386 -> Generic
+2026-02-28 13:37:28,103 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://vz3l6wq4.xyz:808/linux_386 -> Generic
+2026-02-28 13:37:28,103 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,103 [DEBUG   ] __main__:531 - [AlertManager] No family match for hint='various' - using Generic
+2026-02-28 13:37:28,104 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://107.172.230.231/sdxkzX_UNXPOE282.arm5 -> Generic
+2026-02-28 13:37:28,104 [DEBUG   ] __main__:564 - [AlertManager] Alert created: [MEDIUM] url:http://107.172.230.231/sdxkzX_UNXPOE282.arm5 -> Generic
+2026-02-28 13:37:28,121 [INFO    ] __main__:705 - [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260228_123728.html
+2026-02-28 13:37:28,121 [INFO    ] __main__:705 - [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260228_123728.html
+2026-02-28 13:37:28,126 [INFO    ] __main__:734 - [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260228_123728.csv
+2026-02-28 13:37:28,126 [INFO    ] __main__:734 - [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260228_123728.csv
+2026-02-28 13:37:28,130 [INFO    ] __main__:806 - [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260228_123728.txt
+2026-02-28 13:37:28,130 [INFO    ] __main__:806 - [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260228_123728.txt

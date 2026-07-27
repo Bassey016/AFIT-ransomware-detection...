@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Ransomware TI Report - 20260221_164705</title>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:#0d1117;color:#e6edf3}
+  header{background:linear-gradient(135deg,#161b22,#21262d);padding:28px 36px;
+          border-bottom:3px solid #e94560}
+  header h1{font-size:1.7em;color:#e94560;letter-spacing:1px}
+  header p{color:#8b949e;margin-top:6px;font-size:0.85em}
+  .summary{display:flex;gap:16px;padding:24px 36px;background:#161b22}
+  .card{flex:1;background:#21262d;border-radius:8px;padding:18px;text-align:center;
+         border-top:3px solid}
+  .card.critical{border-color:#c0392b}.card.high{border-color:#e67e22}
+  .card.medium{border-color:#f1c40f}.card.total{border-color:#3498db}
+  .card .num{font-size:2.2em;font-weight:bold}
+  .card .label{font-size:0.8em;color:#8b949e;margin-top:4px}
+  .kb-bar{background:#161b22;padding:8px 36px;font-size:0.8em;color:#6e7681;
+            border-bottom:1px solid #21262d}
+  .wrap{padding:0 36px 40px}
+  h2{color:#e94560;margin:26px 0 12px;font-size:1.1em;letter-spacing:1px}
+  table{width:100%;border-collapse:collapse;font-size:0.85em;background:#161b22;
+         border-radius:8px;overflow:hidden}
+  th{background:#21262d;padding:10px 8px;text-align:left;color:#e94560;
+      font-size:0.78em;text-transform:uppercase;letter-spacing:0.8px}
+  td{padding:9px 8px;border-bottom:1px solid #21262d;vertical-align:top}
+  tr:hover td{background:#21262d}
+  code{background:#21262d;padding:2px 5px;border-radius:3px;
+        font-family:monospace;color:#64ffda;font-size:0.95em}
+  .no-alerts{text-align:center;padding:60px;color:#238636;font-size:1.1em}
+  footer{text-align:center;padding:18px;color:#6e7681;font-size:0.78em;
+          border-top:1px solid #21262d}
+</style>
+</head>
+<body>
+<header>
+  <h1>[!] Ransomware Threat Intelligence Report</h1>
+  <p>Generated: 2026-02-21 16:47:05 UTC &nbsp;|&nbsp; Standalone Analyst Tool v2</p>
+</header>
+<div class="summary">
+  <div class="card critical"><div class="num" style="color:#c0392b">0</div><div class="label">CRITICAL</div></div>
+  <div class="card high"><div class="num" style="color:#e67e22">2</div><div class="label">HIGH</div></div>
+  <div class="card medium"><div class="num" style="color:#f1c40f">5</div><div class="label">MEDIUM</div></div>
+  <div class="card total"><div class="num" style="color:#3498db">7</div><div class="label">TOTAL ALERTS</div></div>
+</div>
+<div class="kb-bar">[KB] KB: 324 families (321 enriched) | Source: mitre+ransomware.live (live)</div>
+<div class="wrap">
+  <h2>[!] THREAT ALERTS</h2>
+  
+  <table>
+    <thead><tr>
+      <th>Severity</th><th>Indicator</th><th>Type</th><th>Family / Aliases</th>
+      <th>MITRE ID</th><th>Victims/30d</th><th>Last Activity</th>
+      <th>TTPs</th><th>Feed</th><th>Response Steps</th>
+    </tr></thead>
+    <tbody>
+            <tr>
+                <td><span style="background:#e67e22;color:white;padding:2px 8px;border-radius:4px;font-weight:bold;font-size:0.8em">HIGH</span></td>
+                <td><code>178.62.3.223</code></td>
+                <td style="text-transform:uppercase;font-size:0.8em;color:#aaa">ip</td>
+                <td><strong style="color:#e94560">Feodo</strong><br>
+                    <span style="font-size:0.75em;color:#888">Emotet, TrickBot, BazarLoader, Dridex</span></td>
+                <td style="font-size:0.75em"><a href="https://attack.mitre.org/groups/G0080" target="_blank" style="color:#64ffda">G0080</a></td>
+                <td style="font-size:0.8em;color:#ccc">-</td>
+                <td style="font-size:0.78em;color:#aaa">unknown</td>
+                <td style="font-size:0.75em;color:#bbb">T1071<br>T1055 - Process Injection<br>T1027 - Obfuscated Files</td>
+                <td style="font-size:0.8em;color:#888;max-width:160px;
+                    overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+                    title="Line 16: 2026-02-18T08:05:00Z FIREWALL ALLOW HTTPS src=10.10.3.5 dst=178.62.3.223:8080 bytes=615 policy=outbound-web">feodo_ips</td>
+                <td><ul style="margin:0;padding-left:1em;font-size:0.75em;color:#ddd"><li>CRITICAL WARNING: Botnet C2 activity detected - ransomware deployment likely imminent</li><li>IMMEDIATE: Isolate all infected hosts from network</li><li>IMMEDIATE: Reset all credentials on affected and adjacent systems</li><li>Block all Feodo Tracker C2 IPs at perimeter and internal firewalls</li></ul></td>
+            </tr>
+            <tr>
+                <td><span style="background:#e67e22;color:white;padding:2px 8px;border-radius:4px;font-weight:bold;font-size:0.8em">HIGH</span></td>
+                <td><code>162.243.103.246</code></td>
+                <td style="text-transform:uppercase;font-size:0.8em;color:#aaa">ip</td>
+                <td><strong style="color:#e94560">Feodo</strong><br>
+                    <span style="font-size:0.75em;color:#888">Emotet, TrickBot, BazarLoader, Dridex</span></td>
+                <td style="font-size:0.75em"><a href="https://attack.mitre.org/groups/G0080" target="_blank" style="color:#64ffda">G0080</a></td>
+                <td style="font-size:0.8em;color:#ccc">-</td>
+                <td style="font-size:0.78em;color:#aaa">unknown</td>
+                <td style="font-size:0.75em;color:#bbb">T1071<br>T1055 - Process Injection<br>T1027 - Obfuscated Files</td>
+                <td style="font-size:0.8em;color:#888;max-width:160px;
+                    overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+                    title="Line 18: 2026-02-18T08:08:00Z FIREWALL ALLOW HTTPS src=10.10.2.200 dst=162.243.103.246:443 bytes=594 policy=outbound-web">feodo_ips</td>
+                <td><ul style="margin:0;padding-left:1em;font-size:0.75em;color:#ddd"><li>CRITICAL WARNING: Botnet C2 activity detected - ransomware deployment likely imminent</li><li>IMMEDIATE: Isolate all infected hosts from network</li><li>IMMEDIATE: Reset all credentials on affected and adjacent systems</li><li>Block all Feodo Tracker C2 IPs at perimeter and internal firewalls</li></ul></td>
+            </tr>
+            <tr>
+                <td><span style="background:#f1c40f;color:white;padding:2px 8px;border-radius:4px;font-weight:bold;font-size:0.8em">MEDIUM</span></td>
+                <td><code>http://61.136.87.219:40215/i</code></td>
+                <td style="text-transform:uppercase;font-size:0.8em;color:#aaa">url</td>
+                <td><strong style="color:#e94560">Generic</strong><br>
+                    <span style="font-size:0.75em;color:#888">-</span></td>
+                <td style="font-size:0.75em">-</td>
+                <td style="font-size:0.8em;color:#ccc">-</td>
+                <td style="font-size:0.78em;color:#aaa">unknown</td>
+                <td style="font-size:0.75em;color:#bbb">T1486</td>
+                <td style="font-size:0.8em;color:#888;max-width:160px;
+                    overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+                    title="Line 23: 2026-02-18T08:13:00Z PROXY GET src=10.10.3.5 url=http://61.136.87.219:40215/i status=200 bytes=3444567 category=malware">urlhaus_urls</td>
+                <td><ul style="margin:0;padding-left:1em;font-size:0.75em;color:#ddd"><li>Isolate any systems with confirmed IOC matches</li><li>Block identified malicious IPs and domains at all firewall tiers</li><li>Trigger AV/EDR full scan with updated signatures across environment</li><li>Review recent authentication logs for anomalous activity</li></ul></td>
+            </tr>
+            <tr>
+                <td><span style="background:#f1c40f;color:white;padding:2px 8px;border-radius:4px;font-weight:bold;font-size:0.8em">MEDIUM</span></td>
+                <td><code>http://59.97.249.210:39284/bin.sh</code></td>
+                <td style="text-transform:uppercase;font-size:0.8em;color:#aaa">url</td>
+                <td><strong style="color:#e94560">Generic</strong><br>
+                    <span style="font-size:0.75em;color:#888">-</span></td>
+                <td style="font-size:0.75em">-</td>
+                <td style="font-size:0.8em;color:#ccc">-</td>
+                <td style="font-size:0.78em;color:#aaa">unknown</td>
+                <td style="font-size:0.75em;color:#bbb">T1486</td>
+                <td style="font-size:0.8em;color:#888;max-width:160px;
+                    overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+                    title="Line 27: 2026-02-18T08:19:00Z PROXY GET src=10.10.1.67 url=http://59.97.249.210:39284/bin.sh status=200 bytes=2413488 category=malware">urlhaus_urls</td>
+                <td><ul style="margin:0;padding-left:1em;font-size:0.75em;color:#ddd"><li>Isolate any systems with confirmed IOC matches</li><li>Block identified malicious IPs and domains at all firewall tiers</li><li>Trigger AV/EDR full scan with updated signatures across environment</li><li>Review recent authentication logs for anomalous activity</li></ul></td>
+            </tr>
+            <tr>
+                <td><span style="background:#f1c40f;color:white;padding:2px 8px;border-radius:4px;font-weight:bold;font-size:0.8em">MEDIUM</span></td>
+                <td><code>http://123.11.75.196:50879/bin.sh</code></td>
+                <td style="text-transform:uppercase;font-size:0.8em;color:#aaa">url</td>
+                <td><strong style="color:#e94560">Generic</strong><br>
+                    <span style="font-size:0.75em;color:#888">-</span></td>
+                <td style="font-size:0.75em">-</td>
+                <td style="font-size:0.8em;color:#ccc">-</td>
+                <td style="font-size:0.78em;color:#aaa">unknown</td>
+                <td style="font-size:0.75em;color:#bbb">T1486</td>
+                <td style="font-size:0.8em;color:#888;max-width:160px;
+                    overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+                    title="Line 29: 2026-02-18T08:22:00Z PROXY GET src=10.10.2.200 url=http://123.11.75.196:50879/bin.sh status=200 bytes=3111959 category=malware">urlhaus_urls</td>
+                <td><ul style="margin:0;padding-left:1em;font-size:0.75em;color:#ddd"><li>Isolate any systems with confirmed IOC matches</li><li>Block identified malicious IPs and domains at all firewall tiers</li><li>Trigger AV/EDR full scan with updated signatures across environment</li><li>Review recent authentication logs for anomalous activity</li></ul></td>
+            </tr>
+            <tr>
+                <td><span style="background:#f1c40f;color:white;padding:2px 8px;border-radius:4px;font-weight:bold;font-size:0.8em">MEDIUM</span></td>
+                <td><code>http://vz3l6wq4.xyz:808/linux_386</code></td>
+                <td style="text-transform:uppercase;font-size:0.8em;color:#aaa">url</td>
+                <td><strong style="color:#e94560">Generic</strong><br>
+                    <span style="font-size:0.75em;color:#888">-</span></td>
+                <td style="font-size:0.75em">-</td>
+                <td style="font-size:0.8em;color:#ccc">-</td>
+                <td style="font-size:0.78em;color:#aaa">unknown</td>
+                <td style="font-size:0.75em;color:#bbb">T1486</td>
+                <td style="font-size:0.8em;color:#888;max-width:160px;
+                    overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+                    title="Line 31: 2026-02-18T08:25:00Z PROXY GET src=10.10.3.5 url=http://vz3l6wq4.xyz:808/linux_386 status=200 bytes=3503185 category=malware">urlhaus_urls</td>
+                <td><ul style="margin:0;padding-left:1em;font-size:0.75em;color:#ddd"><li>Isolate any systems with confirmed IOC matches</li><li>Block identified malicious IPs and domains at all firewall tiers</li><li>Trigger AV/EDR full scan with updated signatures across environment</li><li>Review recent authentication logs for anomalous activity</li></ul></td>
+            </tr>
+            <tr>
+                <td><span style="background:#f1c40f;color:white;padding:2px 8px;border-radius:4px;font-weight:bold;font-size:0.8em">MEDIUM</span></td>
+                <td><code>http://107.172.230.231/sdxkzX_UNXPOE282.arm5</code></td>
+                <td style="text-transform:uppercase;font-size:0.8em;color:#aaa">url</td>
+                <td><strong style="color:#e94560">Generic</strong><br>
+                    <span style="font-size:0.75em;color:#888">-</span></td>
+                <td style="font-size:0.75em">-</td>
+                <td style="font-size:0.8em;color:#ccc">-</td>
+                <td style="font-size:0.78em;color:#aaa">unknown</td>
+                <td style="font-size:0.75em;color:#bbb">T1486</td>
+                <td style="font-size:0.8em;color:#888;max-width:160px;
+                    overflow:hidden;text-overflow:ellipsis;white-space:nowrap"
+                    title="Line 33: 2026-02-18T08:28:00Z PROXY GET src=10.10.3.88 url=http://107.172.230.231/sdxkzX_UNXPOE282.arm5 status=200 bytes=4971067 category=malware">urlhaus_urls</td>
+                <td><ul style="margin:0;padding-left:1em;font-size:0.75em;color:#ddd"><li>Isolate any systems with confirmed IOC matches</li><li>Block identified malicious IPs and domains at all firewall tiers</li><li>Trigger AV/EDR full scan with updated signatures across environment</li><li>Review recent authentication logs for anomalous activity</li></ul></td>
+            </tr></tbody>
+  </table>
+</div>
+<footer>Ransomware TI Tool v2 &nbsp;|&nbsp; Report 20260221_164705 &nbsp;|&nbsp;
+Intel from MITRE ATT&CK, ransomware.live, Abuse.ch feeds</footer>
+</body></html>

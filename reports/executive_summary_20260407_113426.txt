@@ -1,0 +1,20 @@
+========================================================================
+RANSOMWARE THREAT INTELLIGENCE â€” EXECUTIVE SUMMARY
+Generated : 2026-04-07 11:34 UTC
+KB Source : cache (kb_cache.json)
+Families  : 331 total, 327 enriched from live feeds
+========================================================================
+
+SCAN RESULTS
+â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€â”€
+  Total Alerts  : 0
+  Critical       : 0
+  High           : 0
+  Medium         : 0
+
+  No threats detected in this scan.
+
+========================================================================
+Refer to the HTML report for full indicator details and TTPs.
+Use the CSV export for SIEM import or further analysis.
+========================================================================

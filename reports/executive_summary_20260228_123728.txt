@@ -1,0 +1,41 @@
+========================================================================
+RANSOMWARE THREAT INTELLIGENCE - EXECUTIVE SUMMARY
+Generated : 2026-02-28 12:37 UTC
+KB Source : cache (kb_cache.json)
+Families  : 324 total, 321 enriched from live feeds
+========================================================================
+
+SCAN RESULTS
+----------------------------------------
+  Total Alerts  : 7
+  Critical       : 0
+  High           : 2
+  Medium         : 5
+
+FAMILY BREAKDOWN
+----------------------------------------
+  Generic                  5 indicator(s)
+  Feodo                    2 indicator(s)
+
+PRIORITY ACTIONS
+----------------------------------------
+RESPONSE GUIDANCE BY FAMILY
+----------------------------------------
+  [Feodo]
+    Also known as: Emotet, TrickBot, BazarLoader
+    MITRE Group: G0080
+    - CRITICAL WARNING: Botnet C2 activity detected - ransomware deployment likely imminent
+    - IMMEDIATE: Isolate all infected hosts from network
+    - IMMEDIATE: Reset all credentials on affected and adjacent systems
+    - Block all Feodo Tracker C2 IPs at perimeter and internal firewalls
+
+  [Generic]
+    - Isolate any systems with confirmed IOC matches
+    - Block identified malicious IPs and domains at all firewall tiers
+    - Trigger AV/EDR full scan with updated signatures across environment
+    - Review recent authentication logs for anomalous activity
+
+========================================================================
+Refer to the HTML report for full indicator details and TTPs.
+Use the CSV export for SIEM import or further analysis.
+========================================================================

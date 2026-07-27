@@ -1,0 +1,1 @@
+timestamp,severity,ioc,ioc_type,matched_family,aliases,mitre_group_id,victim_count_30d,last_activity,ttps,playbook,source_feed,log_context

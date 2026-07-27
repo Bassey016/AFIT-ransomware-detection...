@@ -1,0 +1,862 @@
+2026-02-18 17:29:19,873 [INFO] [KB] Loaded 10 families from static KB
+2026-02-18 17:29:45,057 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-02-18 17:32:03,811 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-02-18 17:32:03,841 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-02-18 17:32:07,268 [INFO] [KB] ransomware.live: 319 groups retrieved
+2026-02-18 17:32:08,257 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-02-18 17:49:37,463 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-02-18 17:49:37,463 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-02-18 17:52:23,222 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-02-18 17:52:23,252 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-02-18 17:52:26,003 [INFO] [KB] ransomware.live: 319 groups retrieved
+2026-02-18 17:52:27,017 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-02-18 18:00:15,199 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-02-18 18:00:15,201 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-02-18 18:00:30,879 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-02-18 18:00:30,901 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-02-18 18:00:38,732 [INFO] [KB] ransomware.live: 319 groups retrieved
+2026-02-18 18:00:39,757 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-02-18 18:00:39,789 [INFO] [KB] Enrichment complete: 7 existing families enriched, 313 new families added — KB total: 323 families
+2026-02-18 18:00:39,829 [INFO] [IOCCollector] Downloading threat intelligence feeds...
+2026-02-18 18:00:40,013 [WARNING] [IOCCollector] Fetch failed (https://ransomware.abuse.ch/feeds/ransomware_ip/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-18 18:00:48,304 [INFO] [IOCCollector] Total IOCs collected: 21,537
+2026-02-18 18:00:48,842 [INFO] [DetectionEngine] Indices built: {'ip': '3', 'domain': '0', 'url': '20,401', 'hash': '1,133'}
+2026-02-18 18:00:48,843 [INFO] [DetectionEngine] Scanning: demo_environment.log
+2026-02-18 18:00:48,850 [INFO] [DetectionEngine] demo_environment.log: 124 lines scanned, 0 IOC match(es)
+2026-02-18 18:00:48,852 [INFO] [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260218_170048.html
+2026-02-18 18:00:48,853 [INFO] [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260218_170048.csv
+2026-02-18 18:00:48,854 [INFO] [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260218_170048.txt
+2026-02-18 18:09:39,229 [INFO] [KB] Cache is fresh — loading from cache
+2026-02-18 18:09:39,235 [INFO] [KB] Loaded 323 families from cache
+2026-02-18 18:09:39,237 [INFO] [IOCCollector] Using cached IOC database
+2026-02-18 18:09:39,336 [INFO] [IOCCollector] Loaded 21,537 IOCs from cache
+2026-02-18 18:09:39,353 [INFO] [DetectionEngine] Indices built: {'ip': '3', 'domain': '0', 'url': '20,401', 'hash': '1,133'}
+2026-02-18 18:09:39,354 [INFO] [DetectionEngine] Scanning: demo_environment.log
+2026-02-18 18:09:39,360 [INFO] [DetectionEngine] demo_environment.log: 124 lines scanned, 0 IOC match(es)
+2026-02-18 18:09:39,364 [INFO] [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260218_170939.html
+2026-02-18 18:09:39,365 [INFO] [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260218_170939.csv
+2026-02-18 18:09:39,366 [INFO] [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260218_170939.txt
+2026-02-18 19:08:39,666 [INFO] [KB] Cache is fresh - loading from cache
+2026-02-18 19:08:39,685 [INFO] [KB] Loaded 323 families from cache
+2026-02-18 19:08:39,685 [INFO] [IOCCollector] Using cached IOC database
+2026-02-18 19:08:39,786 [INFO] [IOCCollector] Loaded 21,537 IOCs from cache
+2026-02-18 19:08:39,797 [INFO] [DetectionEngine] Indices built: {'ip': '3', 'domain': '0', 'url': '20,401', 'hash': '1,133'}
+2026-02-18 19:08:39,798 [INFO] [DetectionEngine] Scanning: real_ioc_test.log
+2026-02-18 19:08:39,804 [INFO] [DetectionEngine] real_ioc_test.log: 42 lines scanned, 11 IOC match(es)
+2026-02-18 19:08:39,808 [INFO] [Report] HTML: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260218_180839.html
+2026-02-18 19:08:39,808 [INFO] [Report] CSV: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260218_180839.csv
+2026-02-18 19:08:39,810 [INFO] [Report] Executive Summary: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260218_180839.txt
+2026-02-21 17:38:50,817 [INFO] [KB] Cache stale or missing - refreshing from live sources
+2026-02-21 17:38:50,818 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-02-21 17:46:50,631 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-02-21 17:46:50,632 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-02-21 17:46:53,699 [INFO] [KB] ransomware.live: 320 groups retrieved
+2026-02-21 17:46:55,138 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-02-21 17:46:55,187 [INFO] [KB] Enrichment complete: 7 existing families enriched, 314 new families added - KB total: 324 families
+2026-02-21 17:46:55,223 [INFO] [KB] Cache saved: 324 families -> C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\data\kb_cache.json
+2026-02-21 17:46:55,224 [INFO] [IOCCollector] Downloading threat intelligence feeds...
+2026-02-21 17:46:55,224 [INFO]   v Abuse.ch Ransomware IP Feed
+2026-02-21 17:46:55,460 [WARNING] [IOCCollector] Fetch failed (https://ransomware.abuse.ch/feeds/ransomware_ip/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-02-21 17:46:55,460 [WARNING]     -> FAILED - skipping ransomware_ips
+2026-02-21 17:46:55,460 [INFO]   v URLhaus Malware URL Feed
+2026-02-21 17:47:01,713 [INFO]     -> 20,715 IOCs loaded
+2026-02-21 17:47:01,713 [INFO]   v Feodo Tracker IP Blocklist
+2026-02-21 17:47:03,537 [INFO]     -> 2 IOCs loaded
+2026-02-21 17:47:03,537 [INFO]   v MalwareBazaar Recent MD5 Hashes
+2026-02-21 17:47:04,851 [INFO]     -> 472 IOCs loaded
+2026-02-21 17:47:04,852 [INFO] [IOCCollector] Total IOCs collected: 21,189
+2026-02-21 17:47:05,750 [INFO] [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,715', 'hash': '472'}
+2026-02-21 17:47:05,751 [INFO] [DetectionEngine] Scanning: real_ioc_test.log
+2026-02-21 17:47:05,760 [INFO] [DetectionEngine] real_ioc_test.log: 42 lines scanned, 8 IOC match(es)
+2026-02-21 17:47:05,767 [INFO] [Report] HTML: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260221_164705.html
+2026-02-21 17:47:05,771 [INFO] [Report] CSV: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260221_164705.csv
+2026-02-21 17:47:05,773 [INFO] [Report] Executive Summary: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260221_164705.txt
+2026-03-26 09:43:13,617 [INFO] [KB] Cache stale or missing - refreshing from live sources
+2026-03-26 09:43:13,618 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-26 09:43:25,380 [WARNING] [KB] Fetch failed (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-03-26 09:43:25,380 [WARNING] [KB] MITRE fetch failed - skipping MITRE enrichment
+2026-03-26 09:43:25,380 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-03-26 09:43:43,679 [INFO] [KB] ransomware.live: 327 groups retrieved
+2026-03-26 09:43:55,360 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-03-26 09:43:55,424 [INFO] [KB] Enrichment complete: 6 existing families enriched, 321 new families added - KB total: 331 families
+2026-03-26 09:43:55,459 [INFO] [KB] Cache saved: 331 families -> c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\data\kb_cache.json
+2026-03-26 09:50:50,720 [INFO] [KB] Loaded 331 families from cache
+2026-03-26 09:51:15,951 [INFO] [KB] Loaded 331 families from cache
+2026-03-26 09:52:24,652 [INFO] [KB] Cache is fresh - loading from cache
+2026-03-26 09:52:24,656 [INFO] [KB] Loaded 331 families from cache
+2026-03-26 09:52:24,658 [INFO] [IOCCollector] Downloading threat intelligence feeds...
+2026-03-26 09:52:24,658 [INFO]   v Abuse.ch Ransomware IP Feed
+2026-03-26 09:52:36,433 [WARNING] [IOCCollector] Fetch failed (https://ransomware.abuse.ch/feeds/ransomware_ip/): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-03-26 09:52:36,434 [WARNING]     -> FAILED - skipping ransomware_ips
+2026-03-26 09:52:36,435 [INFO]   v URLhaus Malware URL Feed
+2026-03-31 11:11:25,844 [INFO] [KB] Cache stale or missing - refreshing from live sources
+2026-03-31 11:11:25,847 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-31 11:12:54,157 [WARNING] [KB] Fetch failed (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>
+2026-03-31 11:12:54,158 [WARNING] [KB] MITRE fetch failed - skipping MITRE enrichment
+2026-03-31 11:12:54,159 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-03-31 11:12:54,160 [WARNING] [KB] Fetch failed (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-03-31 11:12:54,162 [WARNING] [KB] ransomware.live groups fetch failed
+2026-03-31 11:12:54,163 [WARNING] [KB] Fetch failed (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-03-31 11:12:54,163 [WARNING] [KB] ransomware.live victims fetch failed
+2026-03-31 11:12:54,164 [WARNING] [KB] Both live sources failed - falling back to cache/static
+2026-03-31 11:12:54,182 [INFO] [KB] Loaded 331 families from cache
+2026-03-31 11:14:26,220 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-31 11:15:50,562 [WARNING] [KB] Unexpected fetch error (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): IncompleteRead(49152 bytes read, 45077809 more expected)
+2026-03-31 11:15:50,564 [WARNING] [KB] MITRE fetch failed - skipping MITRE enrichment
+2026-03-31 11:15:50,564 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-03-31 11:15:50,567 [WARNING] [KB] Fetch failed (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-03-31 11:15:50,567 [WARNING] [KB] ransomware.live groups fetch failed
+2026-03-31 11:15:50,568 [WARNING] [KB] Fetch failed (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-03-31 11:15:50,569 [WARNING] [KB] ransomware.live victims fetch failed
+2026-03-31 11:15:50,569 [WARNING] [KB] Both live sources failed - falling back to cache/static
+2026-03-31 11:15:50,580 [INFO] [KB] Loaded 331 families from cache
+2026-03-31 16:08:32,992 [INFO] [KB] Cache stale or missing â€” refreshing from live sources
+2026-03-31 16:08:32,992 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-31 16:11:03,838 [WARNING] [KB] Unexpected fetch error (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-03-31 16:11:03,838 [WARNING] [KB] MITRE primary URL failed â€” trying fallback URL...
+2026-03-31 16:13:59,112 [WARNING] [KB] Unexpected fetch error (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-03-31 16:13:59,112 [WARNING] [KB] MITRE fetch failed on both URLs â€” skipping MITRE enrichment
+2026-03-31 16:13:59,112 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-03-31 16:13:59,112 [WARNING] [KB] Fetch failed (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-03-31 16:13:59,112 [WARNING] [KB] ransomware.live groups fetch failed
+2026-03-31 16:13:59,112 [WARNING] [KB] Fetch failed (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-03-31 16:13:59,112 [WARNING] [KB] ransomware.live victims fetch failed
+2026-03-31 16:13:59,112 [WARNING] [KB] Both live sources failed â€” falling back to cache/static
+2026-03-31 16:13:59,133 [INFO] [KB] Loaded 331 families from cache
+2026-03-31 19:10:45,563 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-31 19:19:52,041 [WARNING] [KB] Unexpected fetch error (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): IncompleteRead(18089408 bytes read, 32623762 more expected)
+2026-03-31 19:19:52,126 [WARNING] [KB] MITRE primary URL failed â€” trying fallback URL...
+2026-03-31 19:21:48,187 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-31 21:34:00,685 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-31 21:36:01,621 [WARNING] [KB] Unexpected fetch error (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-03-31 21:36:01,622 [WARNING] [KB] MITRE primary URL failed â€” trying fallback URL...
+2026-03-31 21:37:23,387 [WARNING] [KB] Fetch failed (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [WinError 10054] An existing connection was forcibly closed by the remote host>
+2026-03-31 21:37:23,387 [WARNING] [KB] MITRE fetch failed on both URLs â€” skipping MITRE enrichment
+2026-03-31 21:37:23,388 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-03-31 21:37:59,117 [WARNING] [KB] Unexpected fetch error (https://api.ransomware.live/v2/groups): The read operation timed out
+2026-03-31 21:37:59,120 [WARNING] [KB] ransomware.live groups fetch failed
+2026-03-31 21:38:34,861 [WARNING] [KB] Unexpected fetch error (https://api.ransomware.live/v2/recentvictims): The read operation timed out
+2026-03-31 21:38:34,862 [WARNING] [KB] ransomware.live victims fetch failed
+2026-03-31 21:38:34,862 [WARNING] [KB] Both live sources failed â€” falling back to cache/static
+2026-03-31 21:38:34,877 [INFO] [KB] Loaded 331 families from cache
+2026-03-31 22:10:18,253 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-31 22:30:55,512 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-03-31 22:33:11,691 [WARNING] [KB] Unexpected fetch error (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-03-31 22:33:11,693 [WARNING] [KB] MITRE fetch failed — skipping MITRE enrichment
+2026-03-31 22:33:11,694 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-03-31 22:33:39,223 [WARNING] [KB] Unexpected fetch error (https://api.ransomware.live/v2/groups): The read operation timed out
+2026-03-31 22:33:39,224 [WARNING] [KB] ransomware.live groups fetch failed
+2026-03-31 22:34:02,281 [WARNING] [KB] Unexpected fetch error (https://api.ransomware.live/v2/recentvictims): The read operation timed out
+2026-03-31 22:34:02,282 [WARNING] [KB] ransomware.live victims fetch failed
+2026-03-31 22:34:02,282 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-03-31 22:34:02,291 [INFO] [KB] Loaded 331 families from cache
+2026-03-31 22:36:29,635 [INFO] [KB] Loaded 331 families from cache
+2026-04-02 13:52:19,374 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-04-02 13:52:30,947 [WARNING] [KB] Fetch failed (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-02 13:52:30,948 [WARNING] [KB] MITRE fetch failed — skipping MITRE enrichment
+2026-04-02 13:52:30,950 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-04-02 13:52:52,257 [WARNING] [KB] Unexpected fetch error (https://api.ransomware.live/v2/groups): The read operation timed out
+2026-04-02 13:52:52,257 [WARNING] [KB] ransomware.live groups fetch failed
+2026-04-02 13:53:20,339 [WARNING] [KB] Unexpected fetch error (https://api.ransomware.live/v2/recentvictims): The read operation timed out
+2026-04-02 13:53:20,342 [WARNING] [KB] ransomware.live victims fetch failed
+2026-04-02 13:53:20,342 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-04-02 13:53:20,353 [INFO] [KB] Loaded 331 families from cache
+2026-04-02 14:22:26,000 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-04-02 14:22:37,831 [WARNING] [KB] Fetch failed (attempt 1/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-02 14:22:37,831 [INFO] [KB] Retrying in 1.89s... (attempt 2/3)
+2026-04-02 14:24:04,766 [WARNING] [KB] Unexpected error (attempt 2/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-04-02 14:24:04,769 [INFO] [KB] Retrying in 4.76s... (attempt 3/3)
+2026-04-02 14:27:23,580 [WARNING] [KB] Unexpected error (attempt 3/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-04-02 14:27:23,582 [WARNING] [KB] All 3 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: The read operation timed out
+2026-04-02 14:27:23,582 [WARNING] [KB] MITRE fetch failed — skipping MITRE enrichment
+2026-04-02 14:27:23,582 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-04-02 14:28:03,064 [WARNING] [KB] Unexpected error (attempt 1/3) (https://api.ransomware.live/v2/groups): The read operation timed out
+2026-04-02 14:28:03,064 [INFO] [KB] Retrying in 2.33s... (attempt 2/3)
+2026-04-02 14:28:34,302 [WARNING] [KB] Unexpected error (attempt 2/3) (https://api.ransomware.live/v2/groups): The read operation timed out
+2026-04-02 14:28:34,302 [INFO] [KB] Retrying in 4.46s... (attempt 3/3)
+2026-04-02 14:29:19,234 [WARNING] [KB] Unexpected error (attempt 3/3) (https://api.ransomware.live/v2/groups): The read operation timed out
+2026-04-02 14:29:19,235 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/groups: The read operation timed out
+2026-04-02 14:29:19,235 [WARNING] [KB] ransomware.live groups fetch failed
+2026-04-02 14:29:59,689 [WARNING] [KB] Unexpected error (attempt 1/3) (https://api.ransomware.live/v2/recentvictims): The read operation timed out
+2026-04-02 14:29:59,690 [INFO] [KB] Retrying in 2.22s... (attempt 2/3)
+2026-04-02 14:30:20,757 [WARNING] [KB] Fetch failed (attempt 2/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [WinError 10053] An established connection was aborted by the software in your host machine>
+2026-04-02 14:30:20,792 [INFO] [KB] Retrying in 3.44s... (attempt 3/3)
+2026-04-02 14:30:36,305 [WARNING] [KB] Fetch failed (attempt 3/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-02 14:30:36,305 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-02 14:30:36,307 [WARNING] [KB] ransomware.live victims fetch failed
+2026-04-02 14:30:36,307 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-04-02 14:30:36,313 [INFO] [KB] Loaded 331 families from cache
+2026-04-07 12:33:43,707 [INFO] [KB] Loaded 331 families from cache
+2026-04-07 12:33:43,711 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-04-07 12:33:43,713 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-04-07 12:33:43,805 [WARNING] [KB] Fetch failed (attempt 1/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:43,806 [INFO] [KB] Retrying in 1.71s... (attempt 2/3)
+2026-04-07 12:33:45,518 [WARNING] [KB] Fetch failed (attempt 2/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:45,519 [INFO] [KB] Retrying in 4.37s... (attempt 3/3)
+2026-04-07 12:33:49,891 [WARNING] [KB] Fetch failed (attempt 3/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:49,891 [WARNING] [KB] All 3 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:49,892 [WARNING] [KB] MITRE fetch failed — skipping MITRE enrichment
+2026-04-07 12:33:49,893 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-04-07 12:33:49,932 [WARNING] [KB] Fetch failed (attempt 1/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:49,933 [INFO] [KB] Retrying in 2.33s... (attempt 2/3)
+2026-04-07 12:33:52,264 [WARNING] [KB] Fetch failed (attempt 2/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:52,265 [INFO] [KB] Retrying in 4.61s... (attempt 3/3)
+2026-04-07 12:33:56,877 [WARNING] [KB] Fetch failed (attempt 3/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:56,879 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:56,880 [WARNING] [KB] ransomware.live groups fetch failed
+2026-04-07 12:33:56,912 [WARNING] [KB] Fetch failed (attempt 1/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:56,913 [INFO] [KB] Retrying in 2.02s... (attempt 2/3)
+2026-04-07 12:33:58,935 [WARNING] [KB] Fetch failed (attempt 2/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:33:58,936 [INFO] [KB] Retrying in 3.22s... (attempt 3/3)
+2026-04-07 12:34:02,164 [WARNING] [KB] Fetch failed (attempt 3/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:02,164 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:02,165 [WARNING] [KB] ransomware.live victims fetch failed
+2026-04-07 12:34:02,165 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-04-07 12:34:02,171 [INFO] [KB] Loaded 331 families from cache
+2026-04-07 12:34:02,176 [INFO] [IOCCollector] Downloading threat intelligence feeds...
+2026-04-07 12:34:02,177 [INFO]   â†“ Abuse.ch Ransomware IP Feed
+2026-04-07 12:34:02,216 [WARNING] [IOCCollector] Fetch failed (attempt 1/3) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:02,219 [INFO] [IOCCollector] Retrying in 2.16s... (attempt 2/3)
+2026-04-07 12:34:04,386 [WARNING] [IOCCollector] Fetch failed (attempt 2/3) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:04,387 [INFO] [IOCCollector] Retrying in 3.82s... (attempt 3/3)
+2026-04-07 12:34:08,210 [WARNING] [IOCCollector] Fetch failed (attempt 3/3) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:08,210 [WARNING] [IOCCollector] All 3 attempts failed for https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:08,211 [WARNING]     â†’ FAILED â€” skipping ransomware_ips
+2026-04-07 12:34:08,211 [INFO]   â†“ URLhaus Malware URL Feed
+2026-04-07 12:34:08,255 [WARNING] [IOCCollector] Fetch failed (attempt 1/3) https://urlhaus.abuse.ch/downloads/text_recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:08,256 [INFO] [IOCCollector] Retrying in 2.31s... (attempt 2/3)
+2026-04-07 12:34:10,570 [WARNING] [IOCCollector] Fetch failed (attempt 2/3) https://urlhaus.abuse.ch/downloads/text_recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:10,571 [INFO] [IOCCollector] Retrying in 3.29s... (attempt 3/3)
+2026-04-07 12:34:13,864 [WARNING] [IOCCollector] Fetch failed (attempt 3/3) https://urlhaus.abuse.ch/downloads/text_recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:13,865 [WARNING] [IOCCollector] All 3 attempts failed for https://urlhaus.abuse.ch/downloads/text_recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:13,866 [WARNING]     â†’ FAILED â€” skipping urlhaus_urls
+2026-04-07 12:34:13,866 [INFO]   â†“ Feodo Tracker IP Blocklist
+2026-04-07 12:34:13,900 [WARNING] [IOCCollector] Fetch failed (attempt 1/3) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:13,901 [INFO] [IOCCollector] Retrying in 2.26s... (attempt 2/3)
+2026-04-07 12:34:16,163 [WARNING] [IOCCollector] Fetch failed (attempt 2/3) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:16,163 [INFO] [IOCCollector] Retrying in 3.5s... (attempt 3/3)
+2026-04-07 12:34:19,666 [WARNING] [IOCCollector] Fetch failed (attempt 3/3) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:19,667 [WARNING] [IOCCollector] All 3 attempts failed for https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:19,668 [WARNING]     â†’ FAILED â€” skipping feodo_ips
+2026-04-07 12:34:19,669 [INFO]   â†“ MalwareBazaar Recent MD5 Hashes
+2026-04-07 12:34:19,706 [WARNING] [IOCCollector] Fetch failed (attempt 1/3) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:19,706 [INFO] [IOCCollector] Retrying in 2.11s... (attempt 2/3)
+2026-04-07 12:34:21,819 [WARNING] [IOCCollector] Fetch failed (attempt 2/3) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:21,819 [INFO] [IOCCollector] Retrying in 4.02s... (attempt 3/3)
+2026-04-07 12:34:25,842 [WARNING] [IOCCollector] Fetch failed (attempt 3/3) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:25,843 [WARNING] [IOCCollector] All 3 attempts failed for https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-07 12:34:25,844 [WARNING]     â†’ FAILED â€” skipping bazaar_hashes
+2026-04-07 12:34:25,844 [INFO] [IOCCollector] Total IOCs collected: 0
+2026-04-07 12:34:25,845 [WARNING] [IOCCollector] All feeds failed â€” falling back to cache
+2026-04-07 12:34:25,992 [INFO] [IOCCollector] Loaded 21,984 IOCs from cache
+2026-04-07 12:34:26,012 [INFO] [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-04-07 12:34:26,013 [ERROR] [DetectionEngine] Log file not found: C:\Users\OFOFONONO
+2026-04-07 12:34:26,013 [ERROR] [DetectionEngine] Log file not found: IDORENYIN\Downloads\ransomware
+2026-04-07 12:34:26,014 [ERROR] [DetectionEngine] Log file not found: v2\real_ioc_test.log
+2026-04-07 12:34:26,016 [INFO] [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260407_113426.html
+2026-04-07 12:34:26,017 [INFO] [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260407_113426.csv
+2026-04-07 12:34:26,018 [INFO] [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260407_113426.txt
+2026-04-26 07:49:07,044 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-04-26 07:52:57,140 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-04-26 07:52:57,171 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-04-26 07:53:04,527 [INFO] [KB] ransomware.live: 333 groups retrieved
+2026-04-26 07:53:05,690 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-04-26 07:57:30,542 [INFO] [KB] Loaded 331 families from cache
+2026-04-26 07:58:56,102 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-04-26 08:02:45,100 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-04-26 08:02:45,116 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-04-26 08:02:55,025 [INFO] [KB] ransomware.live: 333 groups retrieved
+2026-04-26 08:02:56,355 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-04-28 09:55:03,106 [INFO] [KB] Loaded 331 families from cache
+2026-04-28 09:55:03,108 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-04-28 09:55:03,110 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-04-28 09:55:03,154 [WARNING] [KB] Fetch failed (attempt 1/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:03,155 [INFO] [KB] Retrying in 2.14s... (attempt 2/3)
+2026-04-28 09:55:05,297 [WARNING] [KB] Fetch failed (attempt 2/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:05,298 [INFO] [KB] Retrying in 3.6s... (attempt 3/3)
+2026-04-28 09:55:08,901 [WARNING] [KB] Fetch failed (attempt 3/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:08,902 [WARNING] [KB] All 3 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:08,904 [WARNING] [KB] MITRE fetch failed — skipping MITRE enrichment
+2026-04-28 09:55:08,905 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-04-28 09:55:08,952 [WARNING] [KB] Fetch failed (attempt 1/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:08,952 [INFO] [KB] Retrying in 2.09s... (attempt 2/3)
+2026-04-28 09:55:11,046 [WARNING] [KB] Fetch failed (attempt 2/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:11,049 [INFO] [KB] Retrying in 4.55s... (attempt 3/3)
+2026-04-28 09:55:15,601 [WARNING] [KB] Fetch failed (attempt 3/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:15,601 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:15,601 [WARNING] [KB] ransomware.live groups fetch failed
+2026-04-28 09:55:15,626 [WARNING] [KB] Fetch failed (attempt 1/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:15,627 [INFO] [KB] Retrying in 2.3s... (attempt 2/3)
+2026-04-28 09:55:17,929 [WARNING] [KB] Fetch failed (attempt 2/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:17,930 [INFO] [KB] Retrying in 3.27s... (attempt 3/3)
+2026-04-28 09:55:21,200 [WARNING] [KB] Fetch failed (attempt 3/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:21,202 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:21,202 [WARNING] [KB] ransomware.live victims fetch failed
+2026-04-28 09:55:21,203 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-04-28 09:55:21,206 [INFO] [KB] Loaded 331 families from cache
+2026-04-28 09:55:21,208 [INFO] [IOCCollector] Downloading threat intelligence feeds...
+2026-04-28 09:55:21,208 [INFO]   â†“ Abuse.ch Ransomware IP Feed
+2026-04-28 09:55:21,236 [WARNING] [IOCCollector] Fetch failed (attempt 1/3) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:21,236 [INFO] [IOCCollector] Retrying in 2.35s... (attempt 2/3)
+2026-04-28 09:55:23,588 [WARNING] [IOCCollector] Fetch failed (attempt 2/3) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:23,588 [INFO] [IOCCollector] Retrying in 4.67s... (attempt 3/3)
+2026-04-28 09:55:28,260 [WARNING] [IOCCollector] Fetch failed (attempt 3/3) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:28,261 [WARNING] [IOCCollector] All 3 attempts failed for https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:28,261 [WARNING]     â†’ FAILED â€” skipping ransomware_ips
+2026-04-28 09:55:28,262 [INFO]   â†“ URLhaus Malware URL Feed
+2026-04-28 09:55:28,295 [WARNING] [IOCCollector] Fetch failed (attempt 1/3) https://urlhaus.abuse.ch/downloads/text_recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:28,296 [INFO] [IOCCollector] Retrying in 2.35s... (attempt 2/3)
+2026-04-28 09:55:30,647 [WARNING] [IOCCollector] Fetch failed (attempt 2/3) https://urlhaus.abuse.ch/downloads/text_recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:30,648 [INFO] [IOCCollector] Retrying in 3.26s... (attempt 3/3)
+2026-04-28 09:55:33,912 [WARNING] [IOCCollector] Fetch failed (attempt 3/3) https://urlhaus.abuse.ch/downloads/text_recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:33,913 [WARNING] [IOCCollector] All 3 attempts failed for https://urlhaus.abuse.ch/downloads/text_recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:33,914 [WARNING]     â†’ FAILED â€” skipping urlhaus_urls
+2026-04-28 09:55:33,915 [INFO]   â†“ Feodo Tracker IP Blocklist
+2026-04-28 09:55:33,956 [WARNING] [IOCCollector] Fetch failed (attempt 1/3) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:33,956 [INFO] [IOCCollector] Retrying in 1.69s... (attempt 2/3)
+2026-04-28 09:55:35,649 [WARNING] [IOCCollector] Fetch failed (attempt 2/3) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:35,651 [INFO] [IOCCollector] Retrying in 3.7s... (attempt 3/3)
+2026-04-28 09:55:39,354 [WARNING] [IOCCollector] Fetch failed (attempt 3/3) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:39,354 [WARNING] [IOCCollector] All 3 attempts failed for https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:39,355 [WARNING]     â†’ FAILED â€” skipping feodo_ips
+2026-04-28 09:55:39,355 [INFO]   â†“ MalwareBazaar Recent MD5 Hashes
+2026-04-28 09:55:39,387 [WARNING] [IOCCollector] Fetch failed (attempt 1/3) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:39,387 [INFO] [IOCCollector] Retrying in 1.63s... (attempt 2/3)
+2026-04-28 09:55:41,020 [WARNING] [IOCCollector] Fetch failed (attempt 2/3) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:41,021 [INFO] [IOCCollector] Retrying in 4.15s... (attempt 3/3)
+2026-04-28 09:55:45,174 [WARNING] [IOCCollector] Fetch failed (attempt 3/3) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:45,175 [WARNING] [IOCCollector] All 3 attempts failed for https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-04-28 09:55:45,175 [WARNING]     â†’ FAILED â€” skipping bazaar_hashes
+2026-04-28 09:55:45,175 [INFO] [IOCCollector] Total IOCs collected: 0
+2026-04-28 09:55:45,177 [WARNING] [IOCCollector] All feeds failed â€” falling back to cache
+2026-04-28 09:55:45,295 [INFO] [IOCCollector] Loaded 21,984 IOCs from cache
+2026-04-28 09:55:45,312 [INFO] [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-04-28 09:55:45,313 [ERROR] [DetectionEngine] Log file not found: C:\Users\OFOFONONO
+2026-04-28 09:55:45,314 [ERROR] [DetectionEngine] Log file not found: IDORENYIN\Downloads\ransomware
+2026-04-28 09:55:45,315 [ERROR] [DetectionEngine] Log file not found: v2\real_ioc_test.log
+2026-04-28 09:55:45,318 [INFO] [Report] HTML: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260428_085545.html
+2026-04-28 09:55:45,320 [INFO] [Report] CSV: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260428_085545.csv
+2026-04-28 09:55:45,322 [INFO] [Report] Executive Summary: C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260428_085545.txt
+2026-05-03 19:35:02,918 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-05-03 19:35:02,977 [WARNING] [KB] Fetch failed (attempt 1/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:02,978 [INFO] [KB] Retrying in 2.24s... (attempt 2/3)
+2026-05-03 19:35:05,221 [WARNING] [KB] Fetch failed (attempt 2/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:05,222 [INFO] [KB] Retrying in 4.5s... (attempt 3/3)
+2026-05-03 19:35:09,725 [WARNING] [KB] Fetch failed (attempt 3/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:09,726 [WARNING] [KB] All 3 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:09,726 [WARNING] [KB] MITRE fetch failed — skipping MITRE enrichment
+2026-05-03 19:35:09,727 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-05-03 19:35:09,767 [WARNING] [KB] Fetch failed (attempt 1/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:09,768 [INFO] [KB] Retrying in 1.92s... (attempt 2/3)
+2026-05-03 19:35:11,691 [WARNING] [KB] Fetch failed (attempt 2/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:11,693 [INFO] [KB] Retrying in 3.43s... (attempt 3/3)
+2026-05-03 19:35:15,128 [WARNING] [KB] Fetch failed (attempt 3/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:15,129 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:15,129 [WARNING] [KB] ransomware.live groups fetch failed
+2026-05-03 19:35:15,171 [WARNING] [KB] Fetch failed (attempt 1/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:15,172 [INFO] [KB] Retrying in 1.95s... (attempt 2/3)
+2026-05-03 19:35:17,124 [WARNING] [KB] Fetch failed (attempt 2/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:17,124 [INFO] [KB] Retrying in 3.21s... (attempt 3/3)
+2026-05-03 19:35:26,745 [WARNING] [KB] Fetch failed (attempt 3/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:26,746 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:35:26,747 [WARNING] [KB] ransomware.live victims fetch failed
+2026-05-03 19:35:26,748 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-05-03 19:35:26,758 [INFO] [KB] Loaded 331 families from cache
+2026-05-03 19:41:39,344 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-05-03 19:41:51,175 [WARNING] [KB] Fetch failed (attempt 1/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:41:51,176 [INFO] [KB] Retrying in 2.26s... (attempt 2/3)
+2026-05-03 19:42:05,264 [WARNING] [KB] Fetch failed (attempt 2/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:42:05,265 [INFO] [KB] Retrying in 3.92s... (attempt 3/3)
+2026-05-03 19:42:20,988 [WARNING] [KB] Fetch failed (attempt 3/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:42:20,989 [WARNING] [KB] All 3 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 19:42:20,989 [WARNING] [KB] MITRE fetch failed — skipping MITRE enrichment
+2026-05-03 19:42:20,990 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-05-03 19:42:55,947 [WARNING] [KB] Unexpected error (attempt 1/3) (https://api.ransomware.live/v2/groups): The read operation timed out
+2026-05-03 19:42:55,949 [INFO] [KB] Retrying in 1.73s... (attempt 2/3)
+2026-05-03 19:43:23,077 [WARNING] [KB] Permanent error for https://api.ransomware.live/v2/groups: <urlopen error _ssl.c:983: The handshake operation timed out> — not retrying
+2026-05-03 19:43:23,078 [WARNING] [KB] ransomware.live groups fetch failed
+2026-05-03 19:43:35,290 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-05-03 19:43:35,291 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-05-03 19:43:35,299 [INFO] [KB] Loaded 331 families from cache
+2026-05-03 22:27:53,254 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-05-03 22:29:56,798 [WARNING] [KB] Unexpected error (attempt 1/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-03 22:29:56,799 [INFO] [KB] Retrying in 2.25s... (attempt 2/3)
+2026-05-03 22:37:41,006 [WARNING] [KB] Unexpected error (attempt 2/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-03 22:37:41,008 [INFO] [KB] Retrying in 4.68s... (attempt 3/3)
+2026-05-03 22:43:21,623 [WARNING] [KB] Unexpected error (attempt 3/3) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-03 22:43:21,624 [WARNING] [KB] All 3 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: The read operation timed out
+2026-05-03 22:43:21,625 [WARNING] [KB] MITRE fetch failed — skipping MITRE enrichment
+2026-05-03 22:43:21,628 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-05-03 22:43:33,137 [WARNING] [KB] Fetch failed (attempt 1/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 22:43:33,142 [INFO] [KB] Retrying in 1.77s... (attempt 2/3)
+2026-05-03 22:43:34,914 [WARNING] [KB] Fetch failed (attempt 2/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 22:43:34,914 [INFO] [KB] Retrying in 3.3s... (attempt 3/3)
+2026-05-03 22:43:38,216 [WARNING] [KB] Fetch failed (attempt 3/3) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 22:43:38,217 [WARNING] [KB] All 3 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 22:43:38,217 [WARNING] [KB] ransomware.live groups fetch failed
+2026-05-03 22:43:38,250 [WARNING] [KB] Fetch failed (attempt 1/3) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-03 22:43:38,251 [INFO] [KB] Retrying in 2.2s... (attempt 2/3)
+2026-05-03 22:44:11,156 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-05-03 22:44:11,157 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-05-03 22:44:11,166 [INFO] [KB] Loaded 331 families from cache
+2026-05-03 22:54:26,384 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-05-03 23:22:48,936 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-05-03 23:22:48,963 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-05-03 23:22:56,965 [INFO] [KB] ransomware.live: 340 groups retrieved
+2026-05-03 23:23:01,096 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-05-05 20:50:22,136 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-05-05 20:52:42,831 [WARNING] [KB] Unexpected error (attempt 1/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-05 20:52:42,832 [INFO] [KB] Retrying in 2.2s... (attempt 2/5)
+2026-05-15 09:43:20,801 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-05-15 09:43:20,803 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-05-15 09:48:26,620 [WARNING] [KB] Unexpected error (attempt 1/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 09:48:26,621 [INFO] [KB] Retrying in 1.95s... (attempt 2/5)
+2026-05-15 09:55:14,028 [WARNING] [KB] Unexpected error (attempt 2/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 09:55:14,029 [INFO] [KB] Retrying in 3.93s... (attempt 3/5)
+2026-05-15 09:58:00,011 [WARNING] [KB] Unexpected error (attempt 3/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 09:58:00,012 [INFO] [KB] Retrying in 6.47s... (attempt 4/5)
+2026-05-15 09:59:14,757 [WARNING] [KB] Unexpected error (attempt 4/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 09:59:14,758 [INFO] [KB] Retrying in 14.23s... (attempt 5/5)
+2026-05-15 10:03:04,614 [WARNING] [KB] Unexpected error (attempt 5/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 10:03:04,615 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json: The read operation timed out
+2026-05-15 10:03:04,615 [WARNING] [KB] Primary MITRE URL failed — trying fallback (mitre/cti)...
+2026-05-15 10:07:35,379 [WARNING] [KB] Unexpected error (attempt 1/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 10:07:35,382 [INFO] [KB] Retrying in 2.0s... (attempt 2/5)
+2026-05-15 10:14:03,416 [WARNING] [KB] Unexpected error (attempt 2/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 10:14:03,416 [INFO] [KB] Retrying in 4.33s... (attempt 3/5)
+2026-05-15 10:15:18,016 [WARNING] [KB] Unexpected error (attempt 3/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 10:15:18,016 [INFO] [KB] Retrying in 8.84s... (attempt 4/5)
+2026-05-15 10:17:15,290 [WARNING] [KB] Unexpected error (attempt 4/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 10:17:15,291 [INFO] [KB] Retrying in 17.36s... (attempt 5/5)
+2026-05-15 10:18:58,284 [WARNING] [KB] Unexpected error (attempt 5/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): The read operation timed out
+2026-05-15 10:18:58,284 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: The read operation timed out
+2026-05-15 10:18:58,285 [WARNING] [KB] Both MITRE URLs failed — skipping MITRE enrichment
+2026-05-15 10:18:58,285 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-05-15 10:18:58,310 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:18:58,311 [INFO] [KB] Retrying in 1.92s... (attempt 2/5)
+2026-05-15 10:19:00,232 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:19:00,232 [INFO] [KB] Retrying in 3.37s... (attempt 3/5)
+2026-05-15 10:19:14,807 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:19:14,807 [INFO] [KB] Retrying in 8.76s... (attempt 4/5)
+2026-05-15 10:19:23,569 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:19:23,569 [INFO] [KB] Retrying in 18.54s... (attempt 5/5)
+2026-05-15 10:19:53,314 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:19:53,314 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:19:53,315 [WARNING] [KB] ransomware.live groups fetch failed
+2026-05-15 10:20:04,532 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11002] getaddrinfo failed>
+2026-05-15 10:20:04,533 [INFO] [KB] Retrying in 1.7s... (attempt 2/5)
+2026-05-15 10:20:06,234 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:20:06,234 [INFO] [KB] Retrying in 3.9s... (attempt 3/5)
+2026-05-15 10:20:21,314 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11002] getaddrinfo failed>
+2026-05-15 10:20:21,315 [INFO] [KB] Retrying in 8.63s... (attempt 4/5)
+2026-05-15 10:20:41,140 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:20:41,141 [INFO] [KB] Retrying in 15.94s... (attempt 5/5)
+2026-05-15 10:21:08,301 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:21:08,301 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:21:08,301 [WARNING] [KB] ransomware.live victims fetch failed
+2026-05-15 10:21:08,301 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-05-15 10:21:08,318 [INFO] [KB] Loaded 331 families from cache
+2026-05-15 10:29:48,083 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-05-15 10:29:48,083 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-05-15 10:29:59,276 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:29:59,277 [INFO] [KB] Retrying in 1.95s... (attempt 2/5)
+2026-05-15 10:33:14,627 [INFO] [KB] Loaded 331 families from cache
+2026-05-15 10:33:53,376 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-05-15 10:33:53,433 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:33:53,434 [INFO] [KB] Retrying in 1.99s... (attempt 2/5)
+2026-05-15 10:33:55,426 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:33:55,427 [INFO] [KB] Retrying in 4.79s... (attempt 3/5)
+2026-05-15 10:34:00,221 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:34:00,222 [INFO] [KB] Retrying in 6.67s... (attempt 4/5)
+2026-05-15 10:34:06,896 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:34:06,899 [INFO] [KB] Retrying in 16.19s... (attempt 5/5)
+2026-05-15 10:34:23,091 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:34:23,092 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:34:23,092 [WARNING] [KB] Primary MITRE URL failed — trying fallback (mitre/cti)...
+2026-05-15 10:34:23,126 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:34:23,127 [INFO] [KB] Retrying in 1.95s... (attempt 2/5)
+2026-05-15 10:34:25,080 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-05-15 10:34:25,081 [INFO] [KB] Retrying in 4.0s... (attempt 3/5)
+2026-06-03 11:34:45,825 [INFO] [KB] Loaded 331 families from cache
+2026-06-03 11:34:45,828 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-06-03 11:34:45,829 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-03 11:34:45,890 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:34:45,890 [INFO] [KB] Retrying in 2.14s... (attempt 2/5)
+2026-06-03 11:34:48,033 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:34:48,034 [INFO] [KB] Retrying in 3.52s... (attempt 3/5)
+2026-06-03 11:34:51,556 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:34:51,557 [INFO] [KB] Retrying in 7.19s... (attempt 4/5)
+2026-06-03 11:34:58,751 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:34:58,753 [INFO] [KB] Retrying in 13.26s... (attempt 5/5)
+2026-06-03 11:35:12,015 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:12,016 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:12,017 [WARNING] [KB] Primary MITRE URL failed — trying fallback (mitre/cti)...
+2026-06-03 11:35:12,056 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:12,056 [INFO] [KB] Retrying in 2.19s... (attempt 2/5)
+2026-06-03 11:35:14,248 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:14,249 [INFO] [KB] Retrying in 4.05s... (attempt 3/5)
+2026-06-03 11:35:18,302 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:18,302 [INFO] [KB] Retrying in 9.52s... (attempt 4/5)
+2026-06-03 11:35:27,827 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:27,828 [INFO] [KB] Retrying in 17.54s... (attempt 5/5)
+2026-06-03 11:35:45,371 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:45,372 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:45,373 [WARNING] [KB] Both MITRE URLs failed — skipping MITRE enrichment
+2026-06-03 11:35:45,374 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-06-03 11:35:45,421 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:45,421 [INFO] [KB] Retrying in 1.76s... (attempt 2/5)
+2026-06-03 11:35:47,184 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:47,185 [INFO] [KB] Retrying in 3.87s... (attempt 3/5)
+2026-06-03 11:35:51,058 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:51,059 [INFO] [KB] Retrying in 8.02s... (attempt 4/5)
+2026-06-03 11:35:59,083 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:35:59,084 [INFO] [KB] Retrying in 18.86s... (attempt 5/5)
+2026-06-03 11:36:17,947 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:36:17,947 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:36:17,948 [WARNING] [KB] ransomware.live groups fetch failed
+2026-06-03 11:36:17,981 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:36:17,982 [INFO] [KB] Retrying in 2.08s... (attempt 2/5)
+2026-06-03 11:36:20,065 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:36:20,066 [INFO] [KB] Retrying in 4.19s... (attempt 3/5)
+2026-06-03 11:36:24,259 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:36:24,260 [INFO] [KB] Retrying in 7.11s... (attempt 4/5)
+2026-06-03 11:36:31,373 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:36:31,374 [INFO] [KB] Retrying in 15.85s... (attempt 5/5)
+2026-06-03 11:36:47,226 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:36:47,228 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:36:47,228 [WARNING] [KB] ransomware.live victims fetch failed
+2026-06-03 11:36:47,229 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-06-03 11:36:47,235 [INFO] [KB] Loaded 331 families from cache
+2026-06-03 11:36:47,238 [INFO] [IOCCollector] Offline mode -- loading IOC cache (may be stale)
+2026-06-03 11:36:47,371 [INFO] [IOCCollector] Loaded 21,984 IOCs from cache
+2026-06-03 11:36:47,388 [INFO] [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-06-03 11:36:47,390 [ERROR] [DetectionEngine] Log file not found: C:\Users\OFOFONONO
+2026-06-03 11:36:47,390 [ERROR] [DetectionEngine] Log file not found: IDORENYIN\Downloads\ransomware
+2026-06-03 11:36:47,392 [ERROR] [DetectionEngine] Log file not found: v2\files\real_ioc_test.txt
+2026-06-03 11:36:47,400 [INFO] [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260603_103647.html
+2026-06-03 11:36:47,402 [INFO] [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260603_103647.csv
+2026-06-03 11:36:47,404 [INFO] [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260603_103647.txt
+2026-06-03 11:45:20,263 [INFO] [KB] Loaded 331 families from cache
+2026-06-03 11:45:20,265 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-06-03 11:45:20,266 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-03 11:45:20,309 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:20,311 [INFO] [KB] Retrying in 1.62s... (attempt 2/5)
+2026-06-03 11:45:21,934 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:21,934 [INFO] [KB] Retrying in 3.43s... (attempt 3/5)
+2026-06-03 11:45:25,367 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:25,369 [INFO] [KB] Retrying in 8.64s... (attempt 4/5)
+2026-06-03 11:45:34,011 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:34,015 [INFO] [KB] Retrying in 16.05s... (attempt 5/5)
+2026-06-03 11:45:50,068 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:50,069 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:50,070 [WARNING] [KB] Primary MITRE URL failed — trying fallback (mitre/cti)...
+2026-06-03 11:45:50,107 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:50,108 [INFO] [KB] Retrying in 2.34s... (attempt 2/5)
+2026-06-03 11:45:52,449 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:52,450 [INFO] [KB] Retrying in 3.57s... (attempt 3/5)
+2026-06-03 11:45:56,022 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:45:56,023 [INFO] [KB] Retrying in 6.54s... (attempt 4/5)
+2026-06-03 11:46:02,565 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:02,566 [INFO] [KB] Retrying in 17.36s... (attempt 5/5)
+2026-06-03 11:46:19,928 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:19,928 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:19,929 [WARNING] [KB] Both MITRE URLs failed — skipping MITRE enrichment
+2026-06-03 11:46:19,929 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-06-03 11:46:19,967 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:19,968 [INFO] [KB] Retrying in 2.12s... (attempt 2/5)
+2026-06-03 11:46:22,090 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:22,091 [INFO] [KB] Retrying in 4.06s... (attempt 3/5)
+2026-06-03 11:46:26,152 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:26,152 [INFO] [KB] Retrying in 8.99s... (attempt 4/5)
+2026-06-03 11:46:35,145 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:35,145 [INFO] [KB] Retrying in 14.83s... (attempt 5/5)
+2026-06-03 11:46:49,978 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:49,979 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:49,979 [WARNING] [KB] ransomware.live groups fetch failed
+2026-06-03 11:46:50,018 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:50,019 [INFO] [KB] Retrying in 1.83s... (attempt 2/5)
+2026-06-03 11:46:51,851 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:51,851 [INFO] [KB] Retrying in 4.53s... (attempt 3/5)
+2026-06-03 11:46:56,384 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:46:56,385 [INFO] [KB] Retrying in 8.98s... (attempt 4/5)
+2026-06-03 11:47:05,367 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:47:05,367 [INFO] [KB] Retrying in 15.29s... (attempt 5/5)
+2026-06-03 11:47:20,661 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:47:20,662 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 11:47:20,663 [WARNING] [KB] ransomware.live victims fetch failed
+2026-06-03 11:47:20,663 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-06-03 11:47:20,672 [INFO] [KB] Loaded 331 families from cache
+2026-06-03 11:47:20,676 [INFO] [IOCCollector] Offline mode -- loading IOC cache (may be stale)
+2026-06-03 11:47:20,861 [INFO] [IOCCollector] Loaded 21,984 IOCs from cache
+2026-06-03 11:47:20,891 [INFO] [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-06-03 11:47:20,892 [ERROR] [DetectionEngine] Log file not found: C:\Users\OFOFONONO
+2026-06-03 11:47:20,893 [ERROR] [DetectionEngine] Log file not found: IDORENYIN\Downloads\ransomware
+2026-06-03 11:47:20,895 [ERROR] [DetectionEngine] Log file not found: v2\real_ioc_test.log
+2026-06-03 11:47:20,897 [INFO] [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260603_104720.html
+2026-06-03 11:47:20,901 [INFO] [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260603_104720.csv
+2026-06-03 11:47:20,903 [INFO] [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260603_104720.txt
+2026-06-03 12:02:46,599 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-06-03 12:02:46,600 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-03 12:02:46,639 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:02:46,640 [INFO] [KB] Retrying in 2.08s... (attempt 2/5)
+2026-06-03 12:02:48,722 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:02:48,723 [INFO] [KB] Retrying in 4.67s... (attempt 3/5)
+2026-06-03 12:02:53,397 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:02:53,398 [INFO] [KB] Retrying in 9.26s... (attempt 4/5)
+2026-06-03 12:03:02,661 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:02,661 [INFO] [KB] Retrying in 14.51s... (attempt 5/5)
+2026-06-03 12:03:17,173 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:17,174 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:17,174 [WARNING] [KB] Primary MITRE URL failed — trying fallback (mitre/cti)...
+2026-06-03 12:03:17,209 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:17,211 [INFO] [KB] Retrying in 1.97s... (attempt 2/5)
+2026-06-03 12:03:19,183 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:19,184 [INFO] [KB] Retrying in 3.5s... (attempt 3/5)
+2026-06-03 12:03:22,686 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:22,687 [INFO] [KB] Retrying in 8.7s... (attempt 4/5)
+2026-06-03 12:03:31,390 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:31,391 [INFO] [KB] Retrying in 14.5s... (attempt 5/5)
+2026-06-03 12:03:45,894 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:45,895 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:45,895 [WARNING] [KB] Both MITRE URLs failed — skipping MITRE enrichment
+2026-06-03 12:03:45,896 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-06-03 12:03:45,932 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:45,932 [INFO] [KB] Retrying in 1.76s... (attempt 2/5)
+2026-06-03 12:03:47,695 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:47,696 [INFO] [KB] Retrying in 4.16s... (attempt 3/5)
+2026-06-03 12:03:51,859 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:03:51,860 [INFO] [KB] Retrying in 9.19s... (attempt 4/5)
+2026-06-03 12:04:01,052 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:01,053 [INFO] [KB] Retrying in 18.01s... (attempt 5/5)
+2026-06-03 12:04:19,066 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:19,066 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:19,067 [WARNING] [KB] ransomware.live groups fetch failed
+2026-06-03 12:04:19,107 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:19,108 [INFO] [KB] Retrying in 1.94s... (attempt 2/5)
+2026-06-03 12:04:21,050 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:21,051 [INFO] [KB] Retrying in 3.89s... (attempt 3/5)
+2026-06-03 12:04:24,945 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:24,946 [INFO] [KB] Retrying in 8.34s... (attempt 4/5)
+2026-06-03 12:04:33,288 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:33,289 [INFO] [KB] Retrying in 18.22s... (attempt 5/5)
+2026-06-03 12:04:51,513 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:51,513 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:51,514 [WARNING] [KB] ransomware.live victims fetch failed
+2026-06-03 12:04:51,515 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-06-03 12:04:51,522 [INFO] [KB] Loaded 331 families from cache
+2026-06-03 12:04:51,529 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-06-03 12:04:51,530 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-03 12:04:51,575 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:51,575 [INFO] [KB] Retrying in 2.11s... (attempt 2/5)
+2026-06-03 12:04:53,687 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:53,687 [INFO] [KB] Retrying in 4.44s... (attempt 3/5)
+2026-06-03 12:04:58,129 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:04:58,130 [INFO] [KB] Retrying in 8.69s... (attempt 4/5)
+2026-06-03 12:05:06,823 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:06,824 [INFO] [KB] Retrying in 18.65s... (attempt 5/5)
+2026-06-03 12:05:25,476 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:25,477 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre-attack/attack-stix-data/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:25,478 [WARNING] [KB] Primary MITRE URL failed — trying fallback (mitre/cti)...
+2026-06-03 12:05:25,522 [WARNING] [KB] Fetch failed (attempt 1/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:25,523 [INFO] [KB] Retrying in 1.77s... (attempt 2/5)
+2026-06-03 12:05:27,295 [WARNING] [KB] Fetch failed (attempt 2/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:27,296 [INFO] [KB] Retrying in 3.45s... (attempt 3/5)
+2026-06-03 12:05:30,749 [WARNING] [KB] Fetch failed (attempt 3/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:30,750 [INFO] [KB] Retrying in 9.23s... (attempt 4/5)
+2026-06-03 12:05:39,985 [WARNING] [KB] Fetch failed (attempt 4/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:39,986 [INFO] [KB] Retrying in 16.8s... (attempt 5/5)
+2026-06-03 12:05:56,789 [WARNING] [KB] Fetch failed (attempt 5/5) (https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:56,790 [WARNING] [KB] All 5 attempts failed for https://raw.githubusercontent.com/mitre/cti/master/enterprise-attack/enterprise-attack.json: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:56,791 [WARNING] [KB] Both MITRE URLs failed — skipping MITRE enrichment
+2026-06-03 12:05:56,791 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-06-03 12:05:56,828 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:56,829 [INFO] [KB] Retrying in 2.01s... (attempt 2/5)
+2026-06-03 12:05:58,841 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:05:58,841 [INFO] [KB] Retrying in 3.5s... (attempt 3/5)
+2026-06-03 12:06:02,345 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:02,345 [INFO] [KB] Retrying in 8.14s... (attempt 4/5)
+2026-06-03 12:06:10,487 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:10,488 [INFO] [KB] Retrying in 16.56s... (attempt 5/5)
+2026-06-03 12:06:27,050 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/groups): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:27,051 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/groups: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:27,051 [WARNING] [KB] ransomware.live groups fetch failed
+2026-06-03 12:06:27,095 [WARNING] [KB] Fetch failed (attempt 1/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:27,096 [INFO] [KB] Retrying in 1.88s... (attempt 2/5)
+2026-06-03 12:06:28,979 [WARNING] [KB] Fetch failed (attempt 2/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:28,980 [INFO] [KB] Retrying in 3.81s... (attempt 3/5)
+2026-06-03 12:06:32,792 [WARNING] [KB] Fetch failed (attempt 3/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:32,793 [INFO] [KB] Retrying in 8.03s... (attempt 4/5)
+2026-06-03 12:06:40,825 [WARNING] [KB] Fetch failed (attempt 4/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:40,826 [INFO] [KB] Retrying in 17.51s... (attempt 5/5)
+2026-06-03 12:06:58,339 [WARNING] [KB] Fetch failed (attempt 5/5) (https://api.ransomware.live/v2/recentvictims): <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:58,340 [WARNING] [KB] All 5 attempts failed for https://api.ransomware.live/v2/recentvictims: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:58,340 [WARNING] [KB] ransomware.live victims fetch failed
+2026-06-03 12:06:58,341 [WARNING] [KB] Both live sources failed — falling back to cache/static
+2026-06-03 12:06:58,349 [INFO] [KB] Loaded 331 families from cache
+2026-06-03 12:06:58,355 [INFO] [IOCCollector] abuse.ch Auth-Key loaded -- all feeds enabled
+2026-06-03 12:06:58,357 [INFO] [IOCCollector] Downloading threat intelligence feeds...
+2026-06-03 12:06:58,360 [INFO]   Fetching Abuse.ch Ransomware IP Feed
+2026-06-03 12:06:58,456 [WARNING] [IOCCollector] Fetch failed (attempt 1/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:06:58,457 [INFO] [IOCCollector] Retrying in 2.09s... (attempt 2/5)
+2026-06-03 12:07:00,552 [WARNING] [IOCCollector] Fetch failed (attempt 2/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:00,553 [INFO] [IOCCollector] Retrying in 3.2s... (attempt 3/5)
+2026-06-03 12:07:03,755 [WARNING] [IOCCollector] Fetch failed (attempt 3/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:03,756 [INFO] [IOCCollector] Retrying in 9.14s... (attempt 4/5)
+2026-06-03 12:07:12,900 [WARNING] [IOCCollector] Fetch failed (attempt 4/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:12,902 [INFO] [IOCCollector] Retrying in 15.81s... (attempt 5/5)
+2026-06-03 12:07:28,715 [WARNING] [IOCCollector] Fetch failed (attempt 5/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:28,717 [WARNING] [IOCCollector] All 5 attempts failed for https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:28,718 [WARNING]     -> FAILED -- skipping ransomware_ips
+2026-06-03 12:07:28,720 [INFO]   Fetching URLhaus Malware URL Feed
+2026-06-03 12:07:28,808 [WARNING] [IOCCollector] Fetch failed (attempt 1/5) https://urlhaus.abuse.ch/downloads/text/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:28,809 [INFO] [IOCCollector] Retrying in 1.7s... (attempt 2/5)
+2026-06-03 12:07:30,513 [WARNING] [IOCCollector] Fetch failed (attempt 2/5) https://urlhaus.abuse.ch/downloads/text/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:30,514 [INFO] [IOCCollector] Retrying in 3.51s... (attempt 3/5)
+2026-06-03 12:07:34,027 [WARNING] [IOCCollector] Fetch failed (attempt 3/5) https://urlhaus.abuse.ch/downloads/text/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:34,028 [INFO] [IOCCollector] Retrying in 9.25s... (attempt 4/5)
+2026-06-03 12:07:43,280 [WARNING] [IOCCollector] Fetch failed (attempt 4/5) https://urlhaus.abuse.ch/downloads/text/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:07:43,281 [INFO] [IOCCollector] Retrying in 17.47s... (attempt 5/5)
+2026-06-03 12:08:00,753 [WARNING] [IOCCollector] Fetch failed (attempt 5/5) https://urlhaus.abuse.ch/downloads/text/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:00,754 [WARNING] [IOCCollector] All 5 attempts failed for https://urlhaus.abuse.ch/downloads/text/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:00,755 [WARNING]     -> FAILED -- skipping urlhaus_urls
+2026-06-03 12:08:00,755 [INFO]   Fetching Feodo Tracker IP Blocklist
+2026-06-03 12:08:00,841 [WARNING] [IOCCollector] Fetch failed (attempt 1/5) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:00,844 [INFO] [IOCCollector] Retrying in 2.2s... (attempt 2/5)
+2026-06-03 12:08:03,048 [WARNING] [IOCCollector] Fetch failed (attempt 2/5) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:03,049 [INFO] [IOCCollector] Retrying in 4.35s... (attempt 3/5)
+2026-06-03 12:08:07,403 [WARNING] [IOCCollector] Fetch failed (attempt 3/5) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:07,404 [INFO] [IOCCollector] Retrying in 7.58s... (attempt 4/5)
+2026-06-03 12:08:14,986 [WARNING] [IOCCollector] Fetch failed (attempt 4/5) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:14,987 [INFO] [IOCCollector] Retrying in 13.9s... (attempt 5/5)
+2026-06-03 12:08:28,889 [WARNING] [IOCCollector] Fetch failed (attempt 5/5) https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:28,890 [WARNING] [IOCCollector] All 5 attempts failed for https://feodotracker.abuse.ch/downloads/ipblocklist.txt: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:28,891 [WARNING]     -> FAILED -- skipping feodo_ips
+2026-06-03 12:08:28,891 [INFO]   Fetching MalwareBazaar Recent MD5 Hashes
+2026-06-03 12:08:28,978 [WARNING] [IOCCollector] Fetch failed (attempt 1/5) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:28,981 [INFO] [IOCCollector] Retrying in 2.16s... (attempt 2/5)
+2026-06-03 12:08:31,144 [WARNING] [IOCCollector] Fetch failed (attempt 2/5) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:31,145 [INFO] [IOCCollector] Retrying in 3.71s... (attempt 3/5)
+2026-06-03 12:08:34,857 [WARNING] [IOCCollector] Fetch failed (attempt 3/5) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:34,858 [INFO] [IOCCollector] Retrying in 6.42s... (attempt 4/5)
+2026-06-03 12:08:41,281 [WARNING] [IOCCollector] Fetch failed (attempt 4/5) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:41,282 [INFO] [IOCCollector] Retrying in 17.81s... (attempt 5/5)
+2026-06-03 12:08:59,095 [WARNING] [IOCCollector] Fetch failed (attempt 5/5) https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:59,095 [WARNING] [IOCCollector] All 5 attempts failed for https://bazaar.abuse.ch/export/txt/md5/recent/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-06-03 12:08:59,096 [WARNING]     -> FAILED -- skipping bazaar_hashes
+2026-06-03 12:08:59,096 [INFO] [IOCCollector] Total IOCs collected: 0
+2026-06-03 12:08:59,097 [WARNING] [IOCCollector] All feeds failed -- falling back to cache
+2026-06-03 12:08:59,458 [INFO] [IOCCollector] Loaded 21,984 IOCs from cache
+2026-06-03 12:08:59,509 [INFO] [DetectionEngine] Indices built: {'ip': '2', 'domain': '0', 'url': '20,954', 'hash': '1,028'}
+2026-06-03 12:08:59,525 [INFO] [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260603_110859.html
+2026-06-03 12:08:59,534 [INFO] [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260603_110859.csv
+2026-06-03 12:08:59,547 [INFO] [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260603_110859.txt
+2026-06-14 17:01:52,566 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-06-14 17:01:52,570 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-14 17:03:53,843 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-06-14 17:03:53,845 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-06-14 17:03:55,620 [INFO] [KB] ransomware.live: 348 groups retrieved
+2026-06-14 17:03:56,451 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-06-14 17:30:02,413 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-06-14 17:30:02,413 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-14 17:33:40,668 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-06-14 17:33:40,684 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-06-14 17:33:43,139 [INFO] [KB] ransomware.live: 348 groups retrieved
+2026-06-14 17:33:43,840 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-06-14 17:44:55,538 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-06-14 17:44:55,538 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-14 17:49:13,412 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-06-14 17:49:13,412 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-14 17:51:52,254 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-06-14 17:51:52,284 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-06-14 17:51:54,039 [INFO] [KB] ransomware.live: 348 groups retrieved
+2026-06-14 17:51:54,883 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-06-14 17:55:04,680 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-06-14 17:58:03,642 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-06-14 17:58:03,709 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-06-14 17:58:05,140 [INFO] [KB] ransomware.live: 348 groups retrieved
+2026-06-14 17:58:05,859 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-07-01 09:01:31,400 [INFO] [KB] Loaded 331 families from cache
+2026-07-01 09:01:31,403 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-07-01 09:01:31,405 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-07-01 09:24:05,682 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-07-02 16:39:12,310 [INFO] [KB] Loaded 331 families from cache
+2026-07-02 16:39:12,317 [INFO] [KB] Cache stale or missing — refreshing from live sources
+2026-07-02 16:39:12,318 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-07-02 16:43:23,579 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-07-02 16:50:32,191 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-07-02 16:50:32,233 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-07-02 16:50:42,672 [INFO] [KB] ransomware.live: 354 groups retrieved
+2026-07-02 16:50:43,800 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-07-02 16:51:40,148 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-07-02 17:14:32,781 [INFO] [KB] Loaded 331 families from cache
+2026-07-02 17:15:04,689 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-07-02 17:23:01,755 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-07-02 17:23:01,803 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-07-02 17:23:04,524 [INFO] [KB] ransomware.live: 354 groups retrieved
+2026-07-02 17:23:05,286 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-07-04 10:11:12,052 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-07-04 10:11:12,054 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-07-04 10:11:15,864 [INFO] [KB] ransomware.live: 354 groups retrieved
+2026-07-04 10:11:15,864 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-07-04 10:12:01,404 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-07-04 10:12:01,407 [INFO] [KB] MITRE cache saved: 21 groups -> C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\data\mitre_cache.json
+2026-07-04 10:12:01,445 [INFO] [KB] Enrichment complete: 8 existing families enriched, 332 new families added — KB total: 342 families
+2026-07-04 10:46:15,634 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-07-04 10:46:15,636 [INFO] [KB] MITRE: using cached parse (21 groups, < 168h old)
+2026-07-04 10:46:19,208 [INFO] [KB] ransomware.live: 354 groups retrieved
+2026-07-04 10:46:19,209 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-07-04 10:46:19,230 [INFO] [KB] Enrichment complete: 8 existing families enriched, 332 new families added â€” KB total: 342 families
+2026-07-04 10:46:19,252 [INFO] [KB] Cache saved: 342 families -> C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\data\kb_cache.json
+2026-07-04 10:55:39,314 [INFO] [KB] Loading current cache/static data (instant, non-blocking)
+2026-07-04 10:55:39,319 [INFO] [KB] Loaded 342 families from cache
+2026-07-04 10:55:39,321 [INFO] [KB] Loading current cache/static data (instant, non-blocking)
+2026-07-04 10:55:39,326 [INFO] [KB] Loaded 342 families from cache
+2026-07-04 10:55:39,331 [INFO] [IOCCollector] abuse.ch Auth-Key loaded -- all feeds enabled
+2026-07-04 10:55:39,331 [INFO] [IOCCollector] Downloading threat intelligence feeds...
+2026-07-04 10:55:39,332 [INFO]   Fetching Abuse.ch Ransomware IP Feed
+2026-07-04 10:55:39,385 [WARNING] [IOCCollector] Fetch failed (attempt 1/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-04 10:55:39,386 [INFO] [IOCCollector] Retrying in 1.89s... (attempt 2/5)
+2026-07-04 10:55:41,279 [WARNING] [IOCCollector] Fetch failed (attempt 2/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-04 10:55:41,279 [INFO] [IOCCollector] Retrying in 3.77s... (attempt 3/5)
+2026-07-04 10:55:45,056 [WARNING] [IOCCollector] Fetch failed (attempt 3/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-04 10:55:45,057 [INFO] [IOCCollector] Retrying in 8.01s... (attempt 4/5)
+2026-07-04 10:55:53,076 [WARNING] [IOCCollector] Fetch failed (attempt 4/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-04 10:55:53,077 [INFO] [IOCCollector] Retrying in 13.87s... (attempt 5/5)
+2026-07-04 10:56:06,960 [WARNING] [IOCCollector] Fetch failed (attempt 5/5) https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-04 10:56:06,960 [WARNING] [IOCCollector] All 5 attempts failed for https://ransomware.abuse.ch/feeds/ransomware_ip/: <urlopen error [Errno 11001] getaddrinfo failed>
+2026-07-04 10:56:06,960 [WARNING]     -> FAILED -- skipping ransomware_ips
+2026-07-04 10:56:06,960 [INFO]   Fetching URLhaus Malware URL Feed
+2026-07-04 10:56:21,146 [INFO]     -> 76,200 IOCs loaded
+2026-07-04 10:56:21,146 [INFO]   Fetching Feodo Tracker IP Blocklist
+2026-07-04 10:56:21,778 [INFO]     -> 5 IOCs loaded
+2026-07-04 10:56:21,779 [INFO]   Fetching MalwareBazaar Recent MD5 Hashes
+2026-07-04 10:56:24,279 [INFO]     -> 722 IOCs loaded
+2026-07-04 10:56:24,295 [INFO] [IOCCollector] Total IOCs collected: 76,927
+2026-07-04 10:56:27,338 [INFO] [DetectionEngine] Indices built: {'ip': '5', 'domain': '0', 'url': '76,200', 'hash': '722'}
+2026-07-04 10:56:27,338 [ERROR] [DetectionEngine] Log file not found.
+    Raw input      : 'c:\\Users\\OFOFONONO'
+    Resolved path  : C:\Users\OFOFONONO
+    Working dir    : C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2
+    Hint: on Windows, 'Copy as path' wraps the path in quotes (e.g. "C:\...\file.log") -- if pasted directly those quote characters can end up as part of the argument. This tool strips surrounding quotes automatically, but double-check the resolved path above matches what you expect (drive letter, slashes, extension -- Windows hides known extensions by default).
+2026-07-04 10:56:27,338 [ERROR] [DetectionEngine] Log file not found.
+    Raw input      : 'IDORENYIN\\Downloads\\ransomware'
+    Resolved path  : C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\IDORENYIN\Downloads\ransomware
+    Working dir    : C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2
+    Hint: on Windows, 'Copy as path' wraps the path in quotes (e.g. "C:\...\file.log") -- if pasted directly those quote characters can end up as part of the argument. This tool strips surrounding quotes automatically, but double-check the resolved path above matches what you expect (drive letter, slashes, extension -- Windows hides known extensions by default).
+2026-07-04 10:56:27,338 [ERROR] [DetectionEngine] Log file not found.
+    Raw input      : 'v2\\real_ioc_test.log'
+    Resolved path  : C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\v2\real_ioc_test.log
+    Working dir    : C:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2
+    Hint: on Windows, 'Copy as path' wraps the path in quotes (e.g. "C:\...\file.log") -- if pasted directly those quote characters can end up as part of the argument. This tool strips surrounding quotes automatically, but double-check the resolved path above matches what you expect (drive letter, slashes, extension -- Windows hides known extensions by default).
+2026-07-04 10:56:27,370 [INFO] [Report] HTML: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260704_095627.html
+2026-07-04 10:56:27,385 [INFO] [Report] CSV: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\threat_report_20260704_095627.csv
+2026-07-04 10:56:27,388 [INFO] [Report] Executive Summary: c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\reports\executive_summary_20260704_095627.txt
+2026-07-06 22:27:29,703 [INFO] [KB] Loaded 342 families from cache
+2026-07-27 18:36:36,493 [INFO] [KB] Fetching MITRE ATT&CK enterprise dataset (this may take a moment)...
+2026-07-27 18:36:36,496 [INFO] [KB] Fetching ransomware.live group activity data...
+2026-07-27 18:37:01,003 [INFO] [KB] ransomware.live: 370 groups retrieved
+2026-07-27 18:37:01,007 [INFO] [KB] ransomware.live: victim counts processed for last 30 days
+2026-07-27 18:37:33,342 [INFO] [KB] MITRE: extracted 21 ransomware group profiles
+2026-07-27 18:37:33,360 [INFO] [KB] MITRE cache saved: 21 groups -> c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\data\mitre_cache.json
+2026-07-27 18:37:33,427 [INFO] [KB] Enrichment complete: 8 existing families enriched, 347 new families added â€” KB total: 357 families
+2026-07-27 18:37:33,458 [INFO] [KB] Cache saved: 357 families -> c:\Users\OFOFONONO IDORENYIN\Downloads\ransomware v2\files\data\kb_cache.json
