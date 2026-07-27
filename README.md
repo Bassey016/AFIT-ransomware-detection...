@@ -1,7 +1,7 @@
 Ransomware Detection and Alert System
 Automated ransomware detection using publicly available Cyber Threat Intelligence (CTI). Collects Indicators of Compromise (IOCs) from multiple free threat feeds, detects them in network logs, and generates prioritized alerts with ransomware-family-specific response playbooks — all at zero cost.
 
-Final Year Project — Cyber Security, [Your University]
+Final Year Project — Cyber Security, Air Force Institute of Technology, Kaduna
 
 Why
 Commercial ransomware detection tools cost ₦5–15 million/year, putting them out of reach for most SMEs. This project automates the operationalization of free public threat intelligence (URLhaus, Feodo Tracker, ThreatFox, OpenPhish, PhishTank + a curated offline database) to provide accessible, pre-encryption ransomware detection.
@@ -15,7 +15,7 @@ Manual indicator scanning — check specific IPs/domains on demand
 Severity-prioritized alerts — CRITICAL/HIGH/MEDIUM/LOW with family-specific incident response playbooks (LockBit, BlackCat/ALPHV, Conti, REvil, Ryuk, and more)
 Multi-format reporting — HTML dashboard, CSV export, executive text summary
 Quick Start
-git clone https://github.com/<your-username>/ransomware-detection-system.git
+git clone https://github.com/Bassey016/AFIT-ransomware-detection.git
 cd ransomware-detection-system
 pip install -r requirements.txt
 python main.py
