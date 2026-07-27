@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+env/
+.venv/
+*.egg-info/
+
+# VS Code
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+
+# Project-generated data (don't commit downloaded/generated content)
+cache/iocs/*.json
+data/*.json
+alerts/*.json
+alerts/*.csv
+reports/*.html
+reports/*.csv
+reports/*.txt
+!cache/iocs/.gitkeep
+!data/.gitkeep
+!alerts/.gitkeep
+!reports/.gitkeep
+
+# Logs
+*.log
+logs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment/secrets
+.env
+*.key
+
+# Test data (keep sample, ignore personal test logs if any)
+test_data/*.local.log
